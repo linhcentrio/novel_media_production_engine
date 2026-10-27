@@ -1,0 +1,28 @@
+{
+  "schema_version": "omnichar-v1.0",
+  "character_group_id": "antagonists_chap409",
+  "name": {
+    "vi": "Phản Diện Chương 409 (Dị Nhân Nguyên Đỉnh & Vân Phàm Trọng Lâu Kỳ)",
+    "zh": "元鼎界异人与重楼期强者云帆",
+    "en": "Chapter 409 Antagonists (Four-armed Mutants & Supreme Master Yun Fan)"
+  },
+  "characters": [
+    {
+      "id": "four_armed_male_mutant",
+      "name": "Dị Nhân Bốn Tay Nam (Thế giới Nguyên Đỉnh)",
+      "visual": "Muscular four-armed alien warrior, ornate weathered bronze chest armor, fierce battle roar, wielding Azure Dragon martial fist qi."
+    },
+    {
+      "id": "four_armed_female_mutant",
+      "name": "Dị Nhân Bốn Tay Nữ (Thế giới Nguyên Đỉnh)",
+      "visual": "Four-armed female warrior in polished dark-purple battle suit, summoning and levitating a golden glowing Kim Dan (Golden Core) to suppress enemies."
+    },
+    {
+      "id": "supreme_master_yun_fan",
+      "name": "Vân Phàm (Cường giả Trọng Lâu Kỳ)",
+      "visual": "Ruthless middle-aged master in regal purple and gold-embroidered robes, long black hair, commanding a towering four-armed ethereal blue-violet Yuan Shen (Primordial Spirit) that blocks the sky."
+    }
+  ],
+  "art_style": "Unreal Engine 5.5 render, 3D Metahuman aesthetics, cinematic ray-traced lighting, photorealistic textures",
+  "reference_sheet": "characters/anchors/villains_chap409_sheet_1790869112714.jpg"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "omnichar-v1.0",
+  "character_id": "kieu_tu_trong",
+  "novel": "Trạch Nhật Phi Thăng",
+  "chapter": 480,
+  "name": {
+    "vi": "Kiều Tử Trọng (Thanh Sương Sư Tổ)",
+    "zh": "乔子仲 (青霜师祖)",
+    "en": "Kieu Tu Trong (Master Qing Shuang)"
+  },
+  "core_identity": {
+    "archetype": "Sư tổ khai sơn Nga Mi / Kẻ câu cá thượng cổ giả trang đệ tử",
+    "age_appearance": 26,
+    "facial_features": "Gương mặt thoạt nhìn bình thường như hòn đá ven đường để che mắt thiên hạ, nhưng đường nét ẩn chứa sự thâm trầm của lão quái vật ngàn năm, trán nổi gân xanh mỗi khi nén giận",
+    "hair": "Tóc đen búi đệ tử Nga Mi đơn giản cài trâm gỗ hoặc ngọc thô mộc",
+    "psychology": "Bị Hứa Ứng đào mộ khoắng sạch 24 viên Hạo Nguyệt Châu rồi còn bị hỏi cách dùng, tức giận đến run người nhưng cố gắng niệm thần chú 'Nhịn!' vì đại cục"
+  },
+  "wardrobe_and_gear": {
+    "clothing": "Đạo bào đệ tử phái Nga Mi màu trắng ánh lam nhạt giản dị, vải thô mộc dệt tay, thắt lưng vải gai, giày vải đen",
+    "artifacts": [
+      {
+        "name": "Nhị Thập Tứ Viên Hạo Nguyệt Châu (24 Hao Yue Pearls)",
+        "visual": "24 viên ngọc châu tỏa ánh trăng bàng bạc lơ lửng, mỗi viên là một tiểu thế giới ẩn chứa thiên địa sơn hà và đạo tràng Thiên đạo rực rỡ"
+      }
+    ]
+  },
+  "references": {
+    "charsheet_liveaction_master": "characters/anchors/kieu_tu_trong_liveaction_character_sheet.jpg"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "omnichar-v1.0",
+  "character_id": "ngai_chuong",
+  "name": {
+    "vi": "Ngài Chuông (Chung Gia)",
+    "zh": "钟爷",
+    "en": "Lord Bell (Chung Gia)"
+  },
+  "core_identity": {
+    "archetype": "Sentient Ancient Spirit Treasure / Sarcastic & Loyal Ancient Protector",
+    "species": "Ancient Divine Bronze Bell Artifact (Thượng Cổ Đồng Chung)",
+    "dimensions": "Height 95 cm, Weight 320 kg",
+    "material": "Archaic verdigris patina bronze with chiseled golden seal script runes",
+    "features": "Dragon-beast suspension crown, resonant flared bell mouth, sonic shockwave emitter"
+  },
+  "personality": "Sarcastic, witty, proud, experienced immortal knowledge, fiercely protective of Hua Ying",
+  "states": [
+    "Dormant / Meditative",
+    "Speaking (Runes Pulsing)",
+    "Defensive Vibration (Sonic Rings)",
+    "Shockwave Detonation",
+    "Shield Barrier Projection"
+  ],
+  "palette": {
+    "verdigris_green": "#3B6B62",
+    "oxidized_bronze": "#263E38",
+    "celestial_gold": "#E8B647",
+    "ancient_charcoal": "#1A211F"
+  },
+  "references": {
+    "charsheet_master_artifact_sheet": "characters/anchors/ngai_chuong_cinematic_production_sheet_1790828149703.jpg"
+  },
+  "versioned_takes": [
+    {
+      "id": "take_01_master_artifact_production_sheet",
+      "path": "characters/anchors/ngai_chuong_cinematic_production_sheet_1790828149703.jpg"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "project": "Trạch Nhật Phi Thăng (Ascending the Heavens on an Auspicious Day)",
+  "chapter_id": 1,
+  "chapter_title": "Mở đầu - Bắt Rắn Trừ Thuế & Thái Nhất Đạo Dẫn",
+  "grid_layout": "3x3",
+  "total_beats": 9,
+  "characters": [
+    {
+      "id": "hua_ying",
+      "name": "Hứa Ứng",
+      "age": 14,
+      "appearance": "Thiếu niên vóc dáng mảnh khảnh, tứ chi thon dài, mười ngón tay thanh tú linh hoạt, da ngăm đen khỏe khoắn vì sương gió, mặc áo vải thô nâu sờn rách, ánh mắt sáng ngời kiên định."
+    },
+    {
+      "id": "lieu_tong_nguyen",
+      "name": "Liễu Tông Nguyên",
+      "title": "Vĩnh Châu Tư Mã",
+      "appearance": "Quan văn trung niên thanh tao, râu dài nho nhã, mặc quan phục vải sẫm màu, nét mặt trầm tư u hoài vì thế sự điêu linh."
+    },
+    {
+      "id": "di_xa_pi_qiu",
+      "name": "Dị Xà (Bì Hưu/Xà Yêu 120 năm)",
+      "appearance": "Đại xà khổng lồ dài hơn ba trượng, thân khoác vảy đen sọc trắng đan xen tương phản cực độc, mắt đỏ rực như than hồng, há miệng phun sương độc xanh tím làm cỏ cây héo rũ tức thì."
+    }
+  ],
+  "beats": [
+    {
+      "beat_id": 1,
+      "grid_position": "Row 1, Col 1",
+      "title": "Liễu Tông Nguyên Đề Bút & Dị Xà Xuất Thế",
+      "scene_description": "Cửa sổ thư phòng huyện Vĩnh Châu, Liễu Tông Nguyên hạ bút viết 'Bộ Xà Giả Thuyết'. Ngoài đường phố bỗng cuộn lên cuồng phong đen kịt, một con cự xà vảy sọc đen trắng dài hơn 3 trượng xé toạc rãnh nước trườn lên, cỏ cây quanh nó héo úa lập tức trong làn khói độc.",
+      "camera": "Góc quay rộng (Wide shot) từ sau lưng Liễu Tông Nguyên nhìn qua khung cửa sổ gỗ ra con phố hoảng loạn.",
+      "lighting": "Ánh sáng chiều muộn u tối, khói độc xanh tím tương phản le lói với ánh đèn dầu trong phòng.",
+      "prompt_image": "Cinematic 3D donghua style, medium-wide view through antique wooden window, scholarly Tang dynasty official holding brush looking out, outside on dusty street a giant 10-meter black snake with sharp white stripes erupting from drainage, dark toxic mist withering vegetation, terrified villagers fleeing, dramatic atmospheric lighting, 8k octane render."
+    },
+    {
+      "beat_id": 2,
+      "grid_position": "Row 1, Col 2",
+      "title": "Kinh Hoàng Phố Thị & Lực Cản Đột Kích",
+      "scene_description": "Đại xà quét đuôi làm sập tường nhà, khói độc lan tỏa khiến một con lợn trắng hít phải ngã quỵ chết ngay. Đúng lúc hiểm nguy ngàn cân treo sợi tóc, một thiếu niên áo thô (Hứa Ứng) lướt tới tung quyền cản phá, kình phong bùng nổ cuốn phăng độc vụ.",
+      "camera": "Góc nhìn thấp năng động (Low-angle dynamic shot), cận cảnh nắm đấm quyền phong xé toạc làn khói độc.",
+      "lighting": "Luồng khí kình sáng trắng xé toạc làn khói tím ô uế, bụi đá bay mù mịt.",
+      "prompt_image": "Dynamic 3D donghua action keyframe, 14-year-old lean tanned boy in ragged coarse clothes punching forward with tremendous sonic air shockwave, dispersing thick purple venomous fog, collapsing village wall in background, giant striped viper recoiling, high octane particles, hyper-detailed motion blur."
+    },
+    {
+      "beat_id": 3,
+      "grid_position": "Row 1, Col 3",
+      "title": "Tuyệt Kỹ Triệt Cốt: Mười Ngón Điểm Long Xà",
+      "scene_description": "Hứa Ứng tung người đá hất cằm cự xà bay lên không trung, thân ảnh như bóng ma áp sát. Mười ngón tay thon dài gõ dồn dập vào từng đốt xương sống của cự xà, tiếng xương trật khớp răng rắc nổ giòn như pháo ran từ đầu đến đuôi.",
+      "camera": "Góc quay cận cảnh chuyển động trên không (Mid-air tracking close-up), đa góc nhìn bàn tay điểm huyệt trật khớp xương cốt.",
+      "lighting": "Tia chớp lực điểm phát sáng ở đầu ngón tay chạm vào vảy rắn đen bóng.",
+      "prompt_image": "Epic donghua mid-air combat shot, young martial artist youth flying alongside huge serpent in mid-air, slender fingers striking snake's spine with glowing pressure points, snake vertebrae dislocating with visible kinetic impact ripples, serpent roaring in agony, dynamic cinematic angle, hyper-realistic physics."
+    },
+    {
+      "beat_id": 4,
+      "grid_position": "Row 2, Col 1",
+      "title": "Bắt Rắn Đổi Thuế Đinh",
+      "scene_description": "Cự xà mềm oặt bất động dưới đất, Hứa Ứng bình thản nắm đuôi rắn kéo lê trên đường trước ánh mắt thán phục của dân làng. Liễu Tông Nguyên bước ra thăm hỏi, Hứa Ứng giãi bày: chỉ có bắt dị xà nộp quan mới mong được miễn trừ thuế má sưu dịch.",
+      "camera": "Góc quay ngang tầm mắt (Eye-level full shot), Hứa Ứng thong dong kéo đuôi con mãng xà khổng lồ.",
+      "lighting": "Ánh hoàng hôn ngả vàng chiếu rọi bóng người thiếu niên đổ dài trên nền đất đá Vĩnh Châu.",
+      "prompt_image": "Detailed donghua scene, humble 14yo boy effortlessly dragging massive paralyzed black-and-white python by its tail down ancient cobblestone street, admiring peasants cheering from doorways, gentle sunset golden hour illumination, realistic cloth texture and dusty road."
+    },
+    {
+      "beat_id": 5,
+      "grid_position": "Row 2, Col 2",
+      "title": "Xà Yêu Mở Miệng & Bi Kịch Ba Đời",
+      "scene_description": "Con rắn đột ngột nói tiếng người cầu xin tha mạng, than thở gia phả 3 đời tu hành đều chết dưới tay thợ săn rắn. Hứa Ứng dứt khoát đưa tay tháo khớp hàm xà yêu, mắt hoe đỏ đáp lại: nếu không bắt rắn nộp thuế thì chính bản thân và dân nghèo cũng chết đói.",
+      "camera": "Cận cảnh đối mặt (Close-up shot) giữa ánh mắt buồn bã của Hứa Ứng và đôi mắt đỏ van lơn của Xà Yêu.",
+      "lighting": "Bóng tối chạng vạng đổ dồn, ánh mắt thiếu niên lấp lánh ngấn lệ trong sự nghiệt ngã của số phận.",
+      "prompt_image": "Emotional dramatic close-up, young boy dislocating the talking serpent's jaw with a swift finger technique, snake's pleading crimson eyes, boy's eyes reddened with poignant sorrow, ancient scholar watching in background with tears, solemn dusk atmosphere, photorealistic anime 3D."
+    },
+    {
+      "beat_id": 6,
+      "grid_position": "Row 2, Col 3",
+      "title": "Bút Mực Khóc Thương: Bộ Xà Giả Thuyết",
+      "scene_description": "Chứng kiến bi kịch cùng cực, Liễu Tông Nguyên nghẹn ngào rớt lệ, nhận ra sưu cao thuế nặng còn độc hơn dị xà. Trở về án thư dưới ngọn nến lay lắt, ông hạ bút viết nên thiên cổ kỳ văn 'Bộ Xà Giả Thuyết' lưu truyền hậu thế.",
+      "camera": "Góc nhìn nghiêng cận cảnh bàn viết (Over-the-shoulder medium shot), ngọn bút lông lia chữ Hán sắc sảo trên cuộn giấy vàng.",
+      "lighting": "Ánh nến ấm áp chập chờn chiếu rọi gương mặt bi tráng cùng hàng lệ lăn trên gò má vị Tư Mã.",
+      "prompt_image": "Poignant master shot, Tang dynasty official sitting by wooden desk at night under flickering candlelight, writing Chinese calligraphy with tear falling onto paper scroll, profound sadness, ink textures, atmospheric cinematic lighting, highly emotional visual."
+    },
+    {
+      "beat_id": 7,
+      "grid_position": "Row 3, Col 1",
+      "title": "Đêm Náo Loạn & Con Mồi Trong Lu",
+      "scene_description": "Đêm xuống, Hứa Ứng nhốt dị xà vào vại sành lớn rồi đi ngủ. Xà yêu âm thầm cọ quậy nối lại xương cốt hòng cắn chết thiếu niên. Nửa đêm quan sai rầm rộ như thổ phỉ xông vào thôn xóm gõ cửa đòi thuế, Hứa Ứng bừng tỉnh thắp đèn soi lu kiểm tra rồi lại thanh thản nằm xuống.",
+      "camera": "Góc nhìn từ trên cao xuống lu nước (High-angle shot looking down into large ceramic jar), ánh đèn dầu chiếu bóng xà yêu đang vặn mình.",
+      "lighting": "Ánh sáng ngọn đèn dầu le lói trong bóng đêm sâu thẳm, ánh lửa đuốc của quan sai hắt qua khe cửa.",
+      "prompt_image": "Atmospheric interior shot, rustic ancient mud-brick cottage at midnight, boy holding small oil lamp peering into large glazed clay jar where giant serpent is coiling silently, torchlight flares visible through window slates outside, gritty contrast, high detail."
+    },
+    {
+      "beat_id": 8,
+      "grid_position": "Row 3, Col 2",
+      "title": "Triêu Dương Tố Khí: Thái Nhất Đạo Dẫn",
+      "scene_description": "Rạng sáng, Hứa Ứng ngồi xếp bằng hướng về vầng thái dương mọc. Thiếu niên từ từ thổ nạp theo bí pháp Thái Nhất Đạo Dẫn Công mang theo từ trận hỏa hoạn 7 năm trước. Vô số đốm sáng linh khí bơi lượn trong không khí dung nhập vào cơ thể y theo từng nhịp thở.",
+      "camera": "Góc quay trung diện đối xứng (Center eye-level medium shot), bắt trọn thân ảnh thiếu niên tắm trong ánh bình minh đỏ thắm.",
+      "lighting": "Ánh bình minh vàng rực rỡ xuyên qua lớp sương sớm, các hạt quang tử linh khí phát sáng huyền ảo.",
+      "prompt_image": "Majestic sunrise shot, 14-year-old boy in rustic attire sitting cross-legged facing rising golden sun on mist-covered hillside, glowing golden motes of light drawn into his chest during deep breathing meditation, serene yet powerful atmosphere, ultra-sharp detail, ethereal particles."
+    },
+    {
+      "beat_id": 9,
+      "grid_position": "Row 3, Col 3",
+      "title": "Đan Điền Lôi Minh & Khí Nhiệt Bạch Vụ",
+      "scene_description": "Bên trong đan điền Hứa Ứng vang lên tiếng sấm rền 'ầm ầm ầm' dội ngược lên yết hầu rồi chìm sâu lắng lại. Toàn thân thiếu niên nóng rực, khói trắng tinh khiết bốc lên nghi ngút quanh đỉnh đầu, hé lộ nền móng thượng thừa của một vị đại tông sư tương lai.",
+      "camera": "Cận cảnh chân dung bán thân (Medium close-up), thần thái tĩnh lặng uy nghiêm, hơi sương trắng cuộn xoáy quanh cơ thể.",
+      "lighting": "Hào quang nội tức tỏa sáng từ vùng bụng đan điền, sương mù trắng tương phản với ánh mặt trời đỏ rực.",
+      "prompt_image": "Mesmerizing martial cultivation keyframe, young boy surrounded by swirling vapor mist steaming from his skin, subtle golden thunder energy pulsing from abdomen area, transcendent aura, sun flares, highest quality donghua masterpiece visual, 8k render."
+    }
+  ]
+}

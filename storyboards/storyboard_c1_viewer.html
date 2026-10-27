@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storyboard 3x3: Trạch Nhật Phi Thăng - Chương 1</title>
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #141c2e;
+      --card-border: #1e293b;
+      --card-hover: #38bdf8;
+      --accent: #f59e0b;
+      --accent-sub: #10b981;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, var(--bg-color) 70%);
+      color: var(--text-main);
+      padding: 24px;
+      min-height: 100vh;
+    }
+
+    header {
+      max-width: 1300px;
+      margin: 0 auto 30px auto;
+      text-align: center;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #f59e0b, #ec4899, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .sub-header {
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    .char-summary {
+      max-width: 1300px;
+      margin: 0 auto 28px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .char-card {
+      background: rgba(30, 41, 59, 0.5);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.9rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .char-card h4 {
+      color: var(--accent-sub);
+      margin-bottom: 4px;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .grid-container {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .beat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .beat-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--card-hover);
+      box-shadow: 0 14px 30px rgba(56, 189, 248, 0.15);
+    }
+
+    .card-top {
+      padding: 14px 18px;
+      background: rgba(15, 23, 42, 0.6);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .beat-number {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 1rem;
+    }
+
+    .grid-pos {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: #0f172a;
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid #334155;
+    }
+
+    .card-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 12px;
+    }
+
+    .beat-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.4;
+    }
+
+    .desc {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .meta-box {
+      background: rgba(15, 23, 42, 0.8);
+      border-left: 3px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.8rem;
+    }
+
+    .meta-box span.label {
+      color: var(--text-muted);
+      font-weight: 600;
+      display: inline-block;
+      width: 75px;
+    }
+
+    .prompt-box {
+      background: #090d16;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      padding: 10px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.75rem;
+      color: #38bdf8;
+      line-height: 1.4;
+      max-height: 110px;
+      overflow-y: auto;
+      position: relative;
+    }
+
+    .prompt-box::before {
+      content: "PROMPT TẠO ẢNH (AI DONGHUA):";
+      display: block;
+      color: var(--text-muted);
+      font-weight: bold;
+      font-size: 0.7rem;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 1024px) {
+      .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    footer {
+      max-width: 1300px;
+      margin: 40px auto 0 auto;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid #1e293b;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Novel Media Production Engine • Kịch bản phân cảnh 3x3</div>
+    <h1>Trạch Nhật Phi Thăng — Chương 1: Mở Đầu</h1>
+    <div class="sub-header">Cấu trúc 9 Beat Cân Bằng Chuẩn Điện Ảnh 3D Donghua • Nguyên tác: Trạch Trư</div>
+  </header>
+
+  <div class="char-summary">
+    <div class="char-card">
+      <h4><span>👤</span> Hứa Ứng (14 tuổi)</h4>
+      <p>Thiếu niên áo vải thô ngăm đen khỏe khoắn, ngón tay thon dài linh hoạt, gánh vác nghề bắt rắn gia truyền, mang bí pháp Thái Nhất Đạo Dẫn Công.</p>
+    </div>
+    <div class="char-card">
+      <h4><span>📜</span> Liễu Tông Nguyên</h4>
+      <p>Vĩnh Châu Tư Mã, quan văn bi phẫn vì thời thế loạn lạc, người chứng kiến thân thủ của Hứa Ứng và chấp bút viết thiên cổ văn "Bộ Xà Giả Thuyết".</p>
+    </div>
+    <div class="char-card">
+      <h4><span>🐍</span> Dị Xà (Xà Yêu 120 năm)</h4>
+      <p>Mãng xà khổng lồ dài hơn 3 trượng, vảy sọc trắng đen cực độc, biết nói tiếng người, bị Hứa Ứng dùng kỹ thuật điểm huyệt bẻ gãy toàn bộ xương cốt.</p>
+    </div>
+  </div>
+
+  <div class="grid-container" id="gridContainer">
+    <!-- 9 Beats được render bằng script bên dưới -->
+  </div>
+
+  <footer>
+    Hệ thống Tác tử Đại Trường Thiên & Centrio VPS1 • Trạch Nhật Phi Thăng Studio Media Production Engine
+  </footer>
+
+  <script>
+    const beatsData = [
+      {
+        beat_id: 1,
+        grid_pos: "Beat 1 [R1-C1]",
+        title: "Liễu Tông Nguyên Đề Bút & Dị Xà Xuất Thế",
+        desc: "Bên khung cửa sổ huyện Vĩnh Châu, Liễu Tông Nguyên vừa hạ bút than khóc sự bạo ngược của sưu thuế thì cuồng phong đen kéo đến. Con cự xà vảy sọc đen trắng dài hơn ba trượng xé rãnh nước trườn lên, độc vụ làm khô héo cỏ cây.",
+        camera: "Wide Shot qua khung cửa sổ",
+        lighting: "U tối chiều muộn, sương độc xanh tím",
+        prompt: "Cinematic 3D donghua style, medium-wide view through antique wooden window, scholarly Tang dynasty official holding brush looking out, outside on dusty street a giant 10-meter black snake with sharp white stripes erupting from drainage, dark toxic mist withering vegetation, terrified villagers fleeing, dramatic atmospheric lighting, 8k octane render."
+      },
+      {
+        beat_id: 2,
+        grid_pos: "Beat 2 [R1-C2]",
+        title: "Kinh Hoàng Phố Thị & Lực Cản Đột Kích",
+        desc: "Đại xà quật đuôi sập nhà, lợn trắng hít độc ngã quỵ chết tươi. Đúng lúc ngàn cân treo sợi tóc, thiếu niên Hứa Ứng xuất hiện như cơn lốc, tung quyền phong dũng mãnh thổi tan độc khí cứu vãn dân lành.",
+        camera: "Low-angle dynamic shot nắm đấm",
+        lighting: "Kình phong sáng rực xé toạc khói tím",
+        prompt: "Dynamic 3D donghua action keyframe, 14-year-old lean tanned boy in ragged coarse clothes punching forward with tremendous sonic air shockwave, dispersing thick purple venomous fog, collapsing village wall in background, giant striped viper recoiling, high octane particles, hyper-detailed motion blur."
+      },
+      {
+        beat_id: 3,
+        grid_pos: "Beat 3 [R1-C3]",
+        title: "Tuyệt Kỹ Triệt Cốt: Mười Ngón Điểm Long Xà",
+        desc: "Hứa Ứng phi thân đá cằm đại xà bay lên không rồi lướt theo. Mười ngón tay mảnh khảnh gõ chớp nhoáng dọc sống lưng xà yêu, tiếng khớp xương trật răng rắc nổ như pháo ran, vô hiệu hóa hoàn toàn con quái vật.",
+        camera: "Mid-air tracking close-up đa góc",
+        lighting: "Chớp quang phát sáng đầu ngón tay",
+        prompt: "Epic donghua mid-air combat shot, young martial artist youth flying alongside huge serpent in mid-air, slender fingers striking snake's spine with glowing pressure points, snake vertebrae dislocating with visible kinetic impact ripples, serpent roaring in agony, dynamic cinematic angle, hyper-realistic physics."
+      },
+      {
+        beat_id: 4,
+        grid_pos: "Beat 4 [R2-C1]",
+        title: "Bắt Rắn Đổi Thuế Đinh",
+        desc: "Cự xà bại trận nằm bất động, Hứa Ứng nắm đuôi kéo lê trên đường trong tiếng reo hò của dân làng. Liễu Tông Nguyên bước ra hỏi han, Hứa Ứng giải thích chỉ có bắt dị xà nộp quan mới mong được miễn tô thuế lao dịch.",
+        camera: "Eye-level full shot thiếu niên & cự xà",
+        lighting: "Hoàng hôn ngả vàng, bóng dài đổ xuống đường",
+        prompt: "Detailed donghua scene, humble 14yo boy effortlessly dragging massive paralyzed black-and-white python by its tail down ancient cobblestone street, admiring peasants cheering from doorways, gentle sunset golden hour illumination, realistic cloth texture and dusty road."
+      },
+      {
+        beat_id: 5,
+        grid_pos: "Beat 5 [R2-C2]",
+        title: "Xà Yêu Mở Miệng & Bi Kịch Ba Đời",
+        desc: "Cự xà cất tiếng người cầu xin tha mạng, than thở ba đời rắn đều chết dưới tay thợ săn. Hứa Ứng tháo quai hàm rắn, vành mắt đỏ hoe nghẹn ngào: Nếu không bắt rắn nộp thuế thì chính bản thân và thôn dân cũng chết đói.",
+        camera: "Close-up song phương thiếu niên & mắt xà",
+        lighting: "Bóng tối chạng vạng, ánh lệ lấp lánh",
+        prompt: "Emotional dramatic close-up, young boy dislocating the talking serpent's jaw with a swift finger technique, snake's pleading crimson eyes, boy's eyes reddened with poignant sorrow, ancient scholar watching in background with tears, solemn dusk atmosphere, photorealistic anime 3D."
+      },
+      {
+        beat_id: 6,
+        grid_pos: "Beat 6 [R2-C3]",
+        title: "Bút Mực Khóc Thương: Bộ Xà Giả Thuyết",
+        desc: "Chứng kiến thực trạng bi thảm, Liễu Tông Nguyên rơi lệ nhận ra sưu thuế hà khắc còn độc hơn dị xà. Dưới ánh nến đêm tịch mịch, ông múa bút như gió viết nên kiệt tác lưu truyền hậu thế 'Bộ Xà Giả Thuyết'.",
+        camera: "Over-the-shoulder medium shot",
+        lighting: "Ánh nến đêm ấm áp lay lắt, giọt lệ lăn",
+        prompt: "Poignant master shot, Tang dynasty official sitting by wooden desk at night under flickering candlelight, writing Chinese calligraphy with tear falling onto paper scroll, profound sadness, ink textures, atmospheric cinematic lighting, highly emotional visual."
+      },
+      {
+        beat_id: 7,
+        grid_pos: "Beat 7 [R3-C1]",
+        title: "Đêm Náo Loạn & Con Mồi Trong Lu",
+        desc: "Hứa Ứng nhốt dị xà vào lu sành lớn. Nửa đêm quan lại ập vào làng đập phá lùng sục thu thuế. Hứa Ứng giật mình cầm đèn soi lu thấy xà yêu vẫn đang vặn vẹo nối khớp thì yên tâm ngủ tiếp.",
+        camera: "High-angle nhìn thẳng vào lu sành",
+        lighting: "Ngọn đèn dầu leo lét, đuốc quan sai bên ngoài",
+        prompt: "Atmospheric interior shot, rustic ancient mud-brick cottage at midnight, boy holding small oil lamp peering into large glazed clay jar where giant serpent is coiling silently, torchlight flares visible through window slates outside, gritty contrast, high detail."
+      },
+      {
+        beat_id: 8,
+        grid_pos: "Beat 8 [R3-C2]",
+        title: "Triêu Dương Tố Khí: Thái Nhất Đạo Dẫn",
+        desc: "Bình minh vừa hé rạng, Hứa Ứng ngồi xếp bằng hướng mặt về vầng thái dương, vận chuyển Thái Nhất Đạo Dẫn Công luyện tập 7 năm qua. Vô vàn hạt quang tử ánh sáng linh khí trôi nổi trong không trung quy tụ vào cơ thể y.",
+        camera: "Center eye-level medium shot cân đối",
+        lighting: "Mặt trời mọc đỏ rực, hạt quang tử vàng óng",
+        prompt: "Majestic sunrise shot, 14-year-old boy in rustic attire sitting cross-legged facing rising golden sun on mist-covered hillside, glowing golden motes of light drawn into his chest during deep breathing meditation, serene yet powerful atmosphere, ultra-sharp detail, ethereal particles."
+      },
+      {
+        beat_id: 9,
+        grid_pos: "Beat 9 [R3-C3]",
+        title: "Đan Điền Lôi Minh & Khí Nhiệt Bạch Vụ",
+        desc: "Trong đan điền Hứa Ứng bộc phát tiếng sấm rền 'ầm ầm ầm' vang vọng lên yết hầu rồi trầm xuống. Toàn thân nóng rực, khói sương trắng bốc lên cuồn cuộn quanh đỉnh đầu, hé lộ căn cốt kỳ tài xuất thế.",
+        camera: "Medium close-up chân dung tĩnh tại",
+        lighting: "Nội tức rực rỡ từ bụng, sương trắng tương phản",
+        prompt: "Mesmerizing martial cultivation keyframe, young boy surrounded by swirling vapor mist steaming from his skin, subtle golden thunder energy pulsing from abdomen area, transcendent aura, sun flares, highest quality donghua masterpiece visual, 8k render."
+      }
+    ];
+
+    const container = document.getElementById('gridContainer');
+    beatsData.forEach(beat => {
+      const card = document.createElement('div');
+      card.className = 'beat-card';
+      card.innerHTML = `
+        <div class="card-top">
+          <span class="beat-number">#${beat.beat_id}</span>
+          <span class="grid-pos">${beat.grid_pos}</span>
+        </div>
+        <div class="card-content">
+          <div class="beat-title">${beat.title}</div>
+          <div class="desc">${beat.desc}</div>
+          <div class="meta-box">
+            <div><span class="label">Ống kính:</span> ${beat.camera}</div>
+            <div style="margin-top:4px;"><span class="label">Ánh sáng:</span> ${beat.lighting}</div>
+          </div>
+          <div class="prompt-box">${beat.prompt}</div>
+        </div>
+      `;
+      container.appendChild(card);
+    });
+  </script>
+</body>
+</html>

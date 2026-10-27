@@ -1,0 +1,86 @@
+﻿{
+    "schema_version":  "omnichar-v1.0",
+    "character_group_id":  "chap427_nai_ha_negotiation",
+    "novel":  "Tráº¡ch Nháº­t Phi ThÄƒng",
+    "chapter":  427,
+    "characters":  [
+                       {
+                           "id":  "manh_ba",
+                           "name":  {
+                                        "vi":  "Máº¡nh BÃ ",
+                                        "zh":  "å­Ÿå©†",
+                                        "en":  "Granny Meng (Meng Po)"
+                                    },
+                           "core_identity":  {
+                                                 "archetype":  "Cá»• lÃ£o U Minh trÃ  chá»§ / NgÆ°á»i canh giá»¯ cáº§u Náº¡i HÃ ",
+                                                 "facial_features":  "GÆ°Æ¡ng máº·t giÃ  nua Ä‘áº§y náº¿p nhÄƒn thá»i gian, Ã¡nh máº¯t lá» Ä‘á» u tá»‘i nhÆ°ng sÃ¢u tháº³m áº©n chá»©a tháº§n quang thÃ¢m thÃºy bÃ­ hiá»ƒm, ná»¥ cÆ°á»i nháº¿ch mÃ©p khÃ³ dÃ²",
+                                                 "hair":  "MÃ¡i tÃ³c báº¡c phÆ¡ bÃºi lá»ng báº±ng chiáº¿c trÃ¢m lÃ m tá»« báº¡ch cá»‘t hoáº·c Ä‘Ã¡ Ä‘en U Minh"
+                                             },
+                           "wardrobe_and_gear":  {
+                                                     "clothing":  "Ão bÃ o váº£i thÃ´ tro xÃ¡m sáº«m viá»n hoa vÄƒn phÃ¹ vÄƒn vong há»“n cá»• Ä‘áº¡i, quáº¥n táº¡p dá» nÃ¢u xá»‰n",
+                                                     "artifacts":  [
+                                                                       {
+                                                                           "name":  "áº¤m TrÃ  U Minh \u0026 BÃ¡t Canh LÃº Láº«n",
+                                                                           "visual":  "áº¤m Ä‘áº¥t nung Ä‘en tuyá»n bá»‘c khÃ³i hÃ n khÃ­ xanh lá»¥c, bÃ¡t gá»‘m thÃ´ chá»©a nÆ°á»›c trÃ  sá»n sá»‡t phÃ¡t ra huá»³nh quang xanh lá»¥c ma má»‹"
+                                                                       },
+                                                                       {
+                                                                           "name":  "U Minh Quá»· Há»a",
+                                                                           "visual":  "Ngá»n lá»­a u lam xanh biáº¿c láº¡nh buá»‘t báº­p bÃ¹ng trong lÃ²ng bÃ n tay, tá»a ra khÃ­ tá»©c Ã¢m hÃ n tá»™t cÃ¹ng"
+                                                                       }
+                                                                   ]
+                                                 },
+                           "dao_xiang_avatar":  {
+                                                    "name":  "Äáº¡o TÆ°á»£ng Vong Há»“n U Minh",
+                                                    "visual":  "BÃ³ng tá»‘i vÃ´ táº­n bao trÃ¹m ChÆ° ThiÃªn Váº¡n Giá»›i, cá»± nhÃ¢n tháº§n ma khá»•ng lá»“ chá»c trá»i, dÆ°á»›i tÃ  Ã¡o choÃ ng Ä‘en lÃ  con sÃ´ng vong há»“n cuá»“n cuá»™n Ä‘á»• vá» tá»« hÃ ng váº¡n tháº¿ giá»›i mang theo vÃ´ sá»‘ u há»“n dÃ£ quá»·"
+                                                }
+                       },
+                       {
+                           "id":  "thoi_vu_tinh",
+                           "name":  {
+                                        "vi":  "Thá»i VÅ© TÃ¬nh",
+                                        "zh":  "æ—¶é›¨æ™´",
+                                        "en":  "Thoi Vu Tinh (Emei Sect Leader)"
+                                    },
+                           "core_identity":  {
+                                                 "archetype":  "Thiáº¿u ná»¯ ChÆ°á»Ÿng mÃ´n nÃºi Nga Mi / Kiáº¿m tu tÃ i hoa kiÃªm táº¥u hÃ i",
+                                                 "facial_features":  "GÆ°Æ¡ng máº·t thanh tÃº xinh Ä‘áº¹p, Ä‘Ã´i máº¯t to trÃ²n lanh lá»£i nhÆ°ng thÆ°á»ng xuyÃªn há»‘t hoáº£ng báº¥t an, Ä‘Ã´i lÃ´ng mÃ y liá»…u nhÃ­u láº¡i",
+                                                 "hair":  "TÃ³c Ä‘en mÆ°á»£t mÃ  bÃºi tiÃªn tá»­ bÃ¡n nguyá»‡t, cÃ i trÃ¢m ngá»c thanh nhÃ£"
+                                             },
+                           "wardrobe_and_gear":  {
+                                                     "clothing":  "Äáº¡o bÃ o tiÃªn tá»­ mÃ u tráº¯ng Ã¡nh lam ngá»c, thÃªu viá»n liÃªn hoa tinh táº¿, Ä‘ai lÆ°ng ngá»c thanh khiáº¿t",
+                                                     "action_signature":  "NgÃ³n tay thon dÃ i liÃªn tá»¥c chá»c vÃ o eo Há»©a á»¨ng má»—i khi lo láº¯ng"
+                                                 }
+                       },
+                       {
+                           "id":  "hac_long_nai_ha",
+                           "name":  {
+                                        "vi":  "Háº¯c Long Náº¡i HÃ ",
+                                        "visual":  "Con rá»“ng Ä‘en cá»• xÆ°a khá»•ng lá»“ nhÆ° dÃ£y nÃºi trÃ¹ng Ä‘iá»‡p chui lÃªn tá»« dÃ²ng sÃ´ng Náº¡i HÃ , váº£y Ä‘en nhÃ¡nh láº¥p lÃ¡nh nhÆ° lÃ´i tháº¡ch, máº¯t Ä‘á» rá»±c nhÆ° nham tháº¡ch, hÃ¡ chiáº¿c miá»‡ng rá»™ng nuá»‘t trá»n bá»c trÃ  Máº¡nh BÃ "
+                                    }
+                       },
+                       {
+                           "id":  "gallows_squad_under_bridge",
+                           "name":  {
+                                        "vi":  "Há»™i Táº¥u HÃ i Bá»‹ Treo DÆ°á»›i Cáº§u Náº¡i HÃ ",
+                                        "members":  [
+                                                        "Ngoan Tháº¥t (Háº¯c XÃ  sinh giÃ¡c sáº¯p hÃ³a rá»“ng run láº©y báº©y)",
+                                                        "NgÃ i ChuÃ´ng (ChuÃ´ng Ä‘á»“ng cá»• kÃ­nh bá»‹ trÃ³i treo ngÆ°á»£c nhÆ°ng váº» máº·t tá»± hÃ o)",
+                                                        "Kim Báº¥t Di (Tam TÃºc Kim Ã” chim vÃ ng ba chÃ¢n ná»•i tráº­n lÃ´i Ä‘Ã¬nh Ä‘Ã²i chÃ©m Máº¡nh BÃ )",
+                                                        "TiÃªn Tháº£o TÃ­m (Cá»ng cá» tÃ­m tháº§n ká»³ trÃªn má»™ cá»• cÅ©ng bá»‹ trÃ³i chung má»™t chÃ¹m)"
+                                                    ]
+                                    }
+                       }
+                   ],
+    "art_style":  "Unreal Engine 5.5 Metahuman, 3D Chinese Donghua CGI animation, ray-traced lighting, subsurface scattering on skin, misty underworld atmosphere",
+    "color_palette":  {
+                          "underworld_teal":  "#1A3B34",
+                          "ghost_fire_green":  "#00FF88",
+                          "nai_ha_water":  "#0D1B2A",
+                          "hua_ying_azure":  "#4A90E2",
+                          "thoi_vu_tinh_white":  "#F0F4F8"
+                      },
+    "liveaction_character_sheets":  {
+                                        "thoi_vu_tinh":  "characters/anchors/thoi_vu_tinh_liveaction_character_sheet.jpg",
+                                        "manh_ba":  "characters/anchors/manh_ba_liveaction_character_sheet.jpg"
+                                    }
+}

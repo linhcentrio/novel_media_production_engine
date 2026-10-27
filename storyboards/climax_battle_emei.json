@@ -1,0 +1,119 @@
+{
+  "project_id": "trach_nhat_phi_thang_climax",
+  "title": "Đại Chiến Nga Mi Sơn - Hứa Ứng vs Nhạn Không Thành",
+  "version": "1.0.0",
+  "standard": "Seedance 2.5 / Unreal Engine 5.5",
+  "total_duration_sec": 45,
+  "characters": [
+    {
+      "id": "hua_ying",
+      "name": "Hứa Ứng",
+      "age": 15,
+      "reference_sheet": "hua_ying_cinematic_production_sheet_1790827714319.jpg",
+      "costume": "Coarse grey hemp tunic, leather wrist bracers, high ponytail",
+      "skills": ["Lôi Dẫn Quyết", "Long Lôi Quyền"]
+    },
+    {
+      "id": "nhan_khong_thanh",
+      "name": "Nhạn Không Thành",
+      "age": 20,
+      "reference_sheet": "nhan_khong_thanh_template1_sheet_1790828503764.jpg",
+      "costume": "Emerald-green inner robe, dark mantle with gold trim, black hair, green jade hairpin",
+      "skills": ["Bích Ngọc Kiếm", "Trận pháp phù chú hoàng kim"]
+    },
+    {
+      "id": "ngoan_that",
+      "name": "Ngoan Thất",
+      "type": "Cự Xà Yêu Vương",
+      "reference_sheet": "ngoan_that_cinematic_production_sheet_1790828068758.jpg",
+      "costume": "Black obsidian glistening scales, horned brow ridge, glowing amber eyes"
+    },
+    {
+      "id": "ngai_chuong",
+      "name": "Ngài Chuông (Chung Gia)",
+      "type": "Cổ Bảo Linh Khí",
+      "reference_sheet": "ngai_chuong_cinematic_production_sheet_1790828149703.jpg",
+      "costume": "Weathered bronze bell with verdigris patina, glowing golden runes"
+    }
+  ],
+  "scenes": [
+    {
+      "beat": 1,
+      "timecode": "00:00 - 00:05",
+      "camera": "Extreme Wide Shot (EWS) - Slow Drone Push Forward",
+      "action": "Biển mây cuồn cuộn hoàng hôn Nga Mi, tảng đá vỡ lơ lửng chịu kình lực",
+      "sfx": ["ambient_mountain_wind_deep", "thunder_rumble_sub_bass"],
+      "voiceover": "Dưới chân Nga Mi, vạn linh phủ phục... Nhưng có kẻ sinh ra không cúi đầu trước thiên mệnh.",
+      "prompt_motion": "Slow epic drone push forward through drifting volumetric fog. Ancient jagged mountain crags pierce twilight storm clouds. Shattered stones float weightlessly. Cinematic 8k 60fps."
+    },
+    {
+      "beat": 2,
+      "timecode": "00:05 - 00:10",
+      "camera": "Medium Shot (MS) - Static Dolly-in",
+      "action": "Hứa Ứng trầm tĩnh đứng tấn; Ngài Chuông lơ lửng bên vai phát hào quang",
+      "sfx": ["bronze_bell_ambient_drone", "robe_flutter_wind"],
+      "voiceover": "Ngài Chuông, trận này chúng ta không lùi!",
+      "prompt_motion": "Smooth cinematic dolly forward toward young cultivator Hua Ying. His coarse hemp robe billows in wind. Ancient bronze bell hovers beside his shoulder with softly pulsing golden runes."
+    },
+    {
+      "beat": 3,
+      "timecode": "00:10 - 00:15",
+      "camera": "Close-Up (CU) - Subtle Orbit 15 degrees",
+      "action": "Nhạn Không Thành (20 tuổi) nhếch mép kiêu bạc, tay chạm chuôi kiếm bích ngọc",
+      "sfx": ["blade_unsheathe_shimmer"],
+      "voiceover": "Chỉ là một tên xà bắt ếch nơi hoang dã, cũng dám múa rìu trước cửa Nga Mi Kiếm Tông?",
+      "prompt_motion": "Tight arc shot orbiting young swordsman Nhan Khong Thanh (20yo, jade hairpin, emerald robe). Arrogant subtle sneer, hand resting on ornate emerald scabbard. Sharp cinematic lighting."
+    },
+    {
+      "beat": 4,
+      "timecode": "00:15 - 00:20",
+      "camera": "Medium Shot (MS) - Quick Pan Right",
+      "action": "Rút Bích Ngọc Kiếm; mảng phù chú màu vàng bay lượn tạo kiếm trận",
+      "sfx": ["paper_talisman_vortex", "jade_sword_resonant_hum"],
+      "prompt_motion": "Fast pan following the emerald sword drawing smoothly from sheath. Swirling golden paper talismans accelerate in orbital defense barrier, trailing golden particle ribbons."
+    },
+    {
+      "beat": 5,
+      "timecode": "00:20 - 00:25",
+      "camera": "Low Angle (LA) - Whip Pan Up",
+      "action": "Hứa Ứng dậm nứt đá; lôi điện lam-tím rực sáng xoắn quanh nắm tay",
+      "sfx": ["electric_arc_crack_stereo", "stone_shatter_impact"],
+      "voiceover": "Lôi Động Cửu Thiên!",
+      "prompt_motion": "Dynamic low angle whip up as Hua Ying stomps cracking stone. Violent violet-blue electricity arcs violently around his right fist, expanding in a glowing plasma sphere."
+    },
+    {
+      "beat": 6,
+      "timecode": "00:25 - 00:30",
+      "camera": "Medium Full Shot (MFS) - Tracking Dolly Forward",
+      "action": "Ngoan Thất nhe nanh gầm thét cùng Hứa Ứng đồng loạt phóng tới xé gió",
+      "sfx": ["giant_snake_roar_hiss", "debris_crumble"],
+      "prompt_motion": "Side-by-side tracking camera moving at high speed. Giant black horned serpent lunges forward with open jaws alongside sprinting Hua Ying, smashing through stone crags."
+    },
+    {
+      "beat": 7,
+      "timecode": "00:30 - 00:35",
+      "camera": "Extreme Close-Up (ECU) - Fast Push-in",
+      "action": "Miệng chuông rung ngân bần bật, phóng sóng âm đĩa tròn chấn động hư không",
+      "sfx": ["ancient_temple_bell_mega_strike", "sub_woofer_drop"],
+      "voiceover": "Đứng lại cho Lão Gia!",
+      "prompt_motion": "Macro zoom into ancient bronze bell rim vibrating violently. Concentric golden acoustic shockwaves ripple through air, vaporizing floating dust and pebbles instantly."
+    },
+    {
+      "beat": 8,
+      "timecode": "00:35 - 00:40",
+      "camera": "Action Close-Up (Action CU) - Bullet Time 360",
+      "action": "Lôi quyền đấm thẳng vào lưỡi Bích Ngọc Kiếm, tia sét và kiếm khí nổ tung",
+      "sfx": ["laser_plasma_metallic_clash", "sonic_boom_glass_shatter"],
+      "prompt_motion": "360-degree rotational bullet time around the collision point. Hua Ying's lightning fist deadlocks against Nhan Khong Thanh's glowing emerald sword blade. Explosive particle burst of blue and gold."
+    },
+    {
+      "beat": 9,
+      "timecode": "00:40 - 00:45",
+      "camera": "High-Angle Crane Shot (HA) - Boom Up and Slow Pull-out",
+      "action": "Hai thân ảnh lơ lửng giữa biển mây giằng co kình lực, đất đá vỡ vụn bay lượn",
+      "sfx": ["epic_orchestral_strings_swell"],
+      "voiceover": "Hảo một chiêu Lôi Dẫn... Ngươi quả thực xứng làm đối thủ của ta!",
+      "prompt_motion": "High crane camera ascends rapidly into upper clouds, looking down at two combatants standing on opposing shattered rock pinnacles in a dramatic tense standoff amidst swirling mist."
+    }
+  ]
+}

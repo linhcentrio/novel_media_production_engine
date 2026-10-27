@@ -1,0 +1,34 @@
+{
+  "schema_version": "omnichar-v1.0",
+  "character_id": "ngoan_that",
+  "name": {
+    "vi": "Ngoan Thất",
+    "zh": "蚖七",
+    "en": "Ngoan That"
+  },
+  "core_identity": {
+    "archetype": "Ancient Horned Demon Dragon-Serpent / Loyal Sworn Brother of Hua Ying",
+    "species": "Horned Black Serpent (Hắc Xà sinh giác sắp hóa rồng)",
+    "length": "12 meters",
+    "scales": "Iridescent black-silver hexagonal scales with pale ventral belly plates",
+    "eyes": "Glowing crystalline amber slit reptilian eyes",
+    "features": "Nascent dragon horn buds on crown, large hood, razor-sharp venom fangs"
+  },
+  "personality": "Intelligent, loyal, proud demon cultivator, protective of Hua Ying, humorous, curious",
+  "palette": {
+    "obsidian_black": "#1C1C24",
+    "silver_grey": "#9E9E9E",
+    "pale_ventral": "#EAE6DF",
+    "amber_gold": "#E5A93C",
+    "draconic_horn": "#5A4638"
+  },
+  "references": {
+    "charsheet_master_creature_sheet": "characters/anchors/ngoan_that_cinematic_production_sheet_1790828068758.jpg"
+  },
+  "versioned_takes": [
+    {
+      "id": "take_01_master_creature_production_sheet",
+      "path": "characters/anchors/ngoan_that_cinematic_production_sheet_1790828068758.jpg"
+    }
+  ]
+}

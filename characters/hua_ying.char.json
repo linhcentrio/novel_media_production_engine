@@ -1,0 +1,103 @@
+﻿{
+    "schema_version":  "omnichar-v1.0",
+    "character_id":  "hua_ying",
+    "name":  {
+                 "vi":  "Há»©a á»¨ng",
+                 "zh":  "è®¸åº”",
+                 "en":  "Hua Ying"
+             },
+    "core_identity":  {
+                          "archetype":  "16-year-old ancient immortal scholar / snake catcher",
+                          "facial_features":  "Handsome youthful face, sharp clear amber-dark eyes, energetic eyebrows, fair smooth skin with subsurface scattering, calm confident smile",
+                          "hair":  "High ponytail bun bound with dark silk ribbon, silky black hair strands framing the face and flowing gracefully down the back"
+                      },
+    "wardrobe_and_gear":  {
+                              "clothing":  "Layered silver-grey and light azure scholar Daoist hanfu robe, subtle cloud-wave brocade patterns, dark leather sash with silver buckle, charcoal travel pants, fitted black boots",
+                              "weapons_and_artifacts":  [
+                                                            {
+                                                                "name":  "NgÃ i ChuÃ´ng (Ancient Bronze Bell)",
+                                                                "visual":  "Ancient oxidised patina bronze bell, hovering above left shoulder, engraved with glowing golden seal script / Sanskrit talisman runes emitting divine golden radiance"
+                                                            }
+                                                        ],
+                              "companions":  [
+                                                 {
+                                                     "name":  "Ngoan Tháº¥t (Giant Snake)",
+                                                     "visual":  "Enormous horned serpent with photorealistic black and silver-grey patterned scales, amber golden slit eyes, coiled faithfully alongside"
+                                                 }
+                                             ]
+                          },
+    "palette":  {
+                    "silver_grey":  "#E0E0E0",
+                    "azure_blue":  "#4A90E2",
+                    "bronze_patina":  "#2E5B53",
+                    "celestial_gold":  "#FFD700",
+                    "charcoal_black":  "#1E1E24"
+                },
+    "prompt_anchors":  {
+                           "consistency_prefix":  "Maintaining strict character consistency with the reference image: The exact same character Hua Ying (without changing original face, keep 100% identical facial features, bone structure, skin tone, eye shape, and hairstyle).",
+                           "style_presets":  {
+                                                 "donghua_3d":  "Realistic 3D CGI Chinese Donghua / Unreal Engine 5 cinematic style, ray-traced lighting, subsurface scattering on skin, photorealistic fabric textures",
+                                                 "manhua_2d":  "Studio anime concept art, clean cel-shading, dynamic Chinese manhua ink lines, 8k resolution"
+                                             }
+                       },
+    "references":  {
+                       "charsheet_2d":  "characters/anchors/hua_ying_charsheet_1790822373813.jpg",
+                       "charsheet_3d":  "characters/anchors/hua_ying_realistic_3d_1790823636261.jpg",
+                       "charsheet_hyperrealistic_3d":  "characters/anchors/hua_ying_hyperrealistic_3d_sheet_1790826872444.jpg",
+                       "charsheet_master_turnaround_breakdown":  "characters/anchors/hua_ying_full_turnaround_breakdown_1790827154439.jpg",
+                       "charsheet_master_solo_turnaround":  "characters/anchors/hua_ying_solo_master_model_sheet_1790827325105.jpg",
+                       "charsheet_gold_standard_production":  "characters/anchors/hua_ying_standard_production_sheet_1790827537651.jpg",
+                       "charsheet_bim_engineer_template":  "characters/anchors/hua_ying_cinematic_production_sheet_1790827714319.jpg",
+                       "charsheet_real_human_actor":  "characters/anchors/hua_ying_real_actor_anchor.jpg",
+                       "charsheet_liveaction_master":  "characters/anchors/hua_ying_liveaction_character_sheet.jpg"
+                   },
+    "versioned_takes":  [
+                            {
+                                "id":  "take_01_portrait_2d",
+                                "path":  "characters/anchors/hua_ying_portrait_1790822020951.jpg"
+                            },
+                            {
+                                "id":  "take_02_model_sheet_2d",
+                                "path":  "characters/anchors/hua_ying_charsheet_1790822373813.jpg"
+                            },
+                            {
+                                "id":  "take_03_model_sheet_3d",
+                                "path":  "characters/anchors/hua_ying_realistic_3d_1790823636261.jpg"
+                            },
+                            {
+                                "id":  "take_04_hyperrealistic_3d_metahuman_sheet",
+                                "path":  "characters/anchors/hua_ying_hyperrealistic_3d_sheet_1790826872444.jpg"
+                            },
+                            {
+                                "id":  "take_05_master_turnaround_asset_breakdown",
+                                "path":  "characters/anchors/hua_ying_full_turnaround_breakdown_1790827154439.jpg"
+                            },
+                            {
+                                "id":  "take_06_master_solo_turnaround_breakdown",
+                                "path":  "characters/anchors/hua_ying_solo_master_model_sheet_1790827325105.jpg"
+                            },
+                            {
+                                "id":  "take_07_gold_standard_production_sheet",
+                                "path":  "characters/anchors/hua_ying_standard_production_sheet_1790827537651.jpg"
+                            },
+                            {
+                                "id":  "take_08_bim_style_cinematic_portrait_sheet",
+                                "path":  "characters/anchors/hua_ying_cinematic_production_sheet_1790827714319.jpg"
+                            },
+                            {
+                                "id":  "take_09_real_human_actor_anchor",
+                                "path":  "characters/anchors/hua_ying_real_actor_anchor.jpg",
+                                "description":  "Authentic live-action human actor reference locked from 8.5-point cinematic raw masterpiece (deep right-cheek dimple, natural skin pores, coarse hemp Hanfu)"
+                            },
+                            {
+                                "id":  "take_10_liveaction_production_sheet",
+                                "path":  "characters/anchors/hua_ying_liveaction_character_sheet.jpg",
+                                "description":  "Full 16:9 Live-Action Production Character Sheet: Turnaround (Front/3/4/Side/Back), Head Study (Warm Smile with deep dimple, Combat focus, Contemplation), Ngai Chuong (Bronze Bell) \u0026 Ngoan That (Serpent), Macro Fabric \u0026 Gear Details."
+                            },
+                            {
+                                "id":  "take_11_liveaction_solo_production_sheet",
+                                "path":  "characters/anchors/hua_ying_liveaction_character_sheet.jpg",
+                                "description":  "Definitive 16:9 Live-Action Solo Character Sheet (Hua Ying ONLY): Bell and Serpent removed. Contains Full-Body Turnaround (Front/3/4/Side/Back), Head Study (Warm Smile with deep dimple, Combat Focus, Contemplation), Dynamic Martial Arts Stances (Offensive \u0026 Defensive), and Macro Fabric Details."
+                            }
+                        ]
+}

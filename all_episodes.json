@@ -1,0 +1,5192 @@
+[
+  {
+    "ep": 1,
+    "chapters": "1-2",
+    "title": "Mở đầu"
+  },
+  {
+    "ep": 2,
+    "chapters": "3-4",
+    "title": "Nộ phạm thiên điều"
+  },
+  {
+    "ep": 3,
+    "chapters": "5-6",
+    "title": "Kẻ sát thần, Hứa Ứng"
+  },
+  {
+    "ep": 4,
+    "chapters": "7-8",
+    "title": "Thân thể lục bí"
+  },
+  {
+    "ep": 5,
+    "chapters": "9-10",
+    "title": "Vu Na Thuật"
+  },
+  {
+    "ep": 6,
+    "chapters": "11-12",
+    "title": "Ba đời nhà ngốc luyện công"
+  },
+  {
+    "ep": 7,
+    "chapters": "13-14",
+    "title": "Chuyện Nại Hà đổi đường"
+  },
+  {
+    "ep": 8,
+    "chapters": "15-16",
+    "title": "Quan tài trong giếng, thiên thần ngoài miếu"
+  },
+  {
+    "ep": 9,
+    "chapters": "17-18",
+    "title": "Yêu tính khó thuần, nhân tính chưa phai"
+  },
+  {
+    "ep": 10,
+    "chapters": "19-20",
+    "title": "Ăn vạ"
+  },
+  {
+    "ep": 11,
+    "chapters": "21-22",
+    "title": "Khu vực Hi Di"
+  },
+  {
+    "ep": 12,
+    "chapters": "23-24",
+    "title": "Thoát sát thành nguyên, Tượng Vương Thần Thể"
+  },
+  {
+    "ep": 13,
+    "chapters": "25-26",
+    "title": "Hoàng Điền Phô phong thần"
+  },
+  {
+    "ep": 14,
+    "chapters": "27-28",
+    "title": "Khiêu khích quan phủ"
+  },
+  {
+    "ep": 15,
+    "chapters": "29-30",
+    "title": "Hứa đại thiện nhân"
+  },
+  {
+    "ep": 16,
+    "chapters": "31-32",
+    "title": "Nhân thể bí cảnh, hắc thiết huyền quan"
+  },
+  {
+    "ep": 17,
+    "chapters": "33-34",
+    "title": "Cõi âm xâm lấn"
+  },
+  {
+    "ep": 18,
+    "chapters": "35-36",
+    "title": "Hồi tưởng Vọng Hương đài"
+  },
+  {
+    "ep": 19,
+    "chapters": "37-38",
+    "title": "Cầu Nại Hà, Mạnh Bà Thang"
+  },
+  {
+    "ep": 20,
+    "chapters": "39-40",
+    "title": "Thần tiên bất lão"
+  },
+  {
+    "ep": 21,
+    "chapters": "41-42",
+    "title": "Khởi nguồn thần bí"
+  },
+  {
+    "ep": 22,
+    "chapters": "43-44",
+    "title": "Người bắt rắn ba trăm năm trước"
+  },
+  {
+    "ep": 23,
+    "chapters": "45-46",
+    "title": "Đặc biệt độc hành, khác với thế gian"
+  },
+  {
+    "ep": 24,
+    "chapters": "47-48",
+    "title": "Đường ta đi không cô độc"
+  },
+  {
+    "ep": 25,
+    "chapters": "49-50",
+    "title": "Ẩn cảnh ẩn hóa được trường sinh"
+  },
+  {
+    "ep": 26,
+    "chapters": "51-52",
+    "title": "Hứa Ứng tiễn Ôn Thần"
+  },
+  {
+    "ep": 27,
+    "chapters": "53-54",
+    "title": "Một đêm nổi gió lớn, ngư long múa lượn"
+  },
+  {
+    "ep": 28,
+    "chapters": "55-56",
+    "title": "Ngoan Thất biến hình"
+  },
+  {
+    "ep": 29,
+    "chapters": "57-58",
+    "title": "Trong miếu, mặt trời mọc tiên sơn lơ lửng"
+  },
+  {
+    "ep": 30,
+    "chapters": "59-60",
+    "title": "Càn khôn trong miếu"
+  },
+  {
+    "ep": 31,
+    "chapters": "61-62",
+    "title": "Nhất kiếm phá giới"
+  },
+  {
+    "ep": 32,
+    "chapters": "63-64",
+    "title": "Mạnh Bà thang của ngươi có pha nước không?"
+  },
+  {
+    "ep": 33,
+    "chapters": "65-66",
+    "title": "Tiên giới này, chẳng lành"
+  },
+  {
+    "ep": 34,
+    "chapters": "67-68",
+    "title": "Thuận thì phàm, nghịch thì tiên"
+  },
+  {
+    "ep": 35,
+    "chapters": "69-70",
+    "title": "Mặt nạ của na sư"
+  },
+  {
+    "ep": 36,
+    "chapters": "71-72",
+    "title": "Tiên tung quỷ ảnh"
+  },
+  {
+    "ep": 37,
+    "chapters": "73-74",
+    "title": "Xà yêu tỏa sáng"
+  },
+  {
+    "ep": 38,
+    "chapters": "75-76",
+    "title": "Nói tiếng quỷ quái"
+  },
+  {
+    "ep": 39,
+    "chapters": "77-78",
+    "title": "Bạch Cốt Đả Thần tiên"
+  },
+  {
+    "ep": 40,
+    "chapters": "79-80",
+    "title": "Hứa công tử, mời uống trà"
+  },
+  {
+    "ep": 41,
+    "chapters": "81-81",
+    "title": ""
+  },
+  {
+    "ep": 42,
+    "chapters": "82-82",
+    "title": "Trồng đạo trong ruộng ánh sáng"
+  },
+  {
+    "ep": 43,
+    "chapters": "83-84",
+    "title": "Hỗn độn sơ khai, mở động thiên Nê Hoàn"
+  },
+  {
+    "ep": 44,
+    "chapters": "85-86",
+    "title": "Dưới lòng đất có thứ gì đó lớn như núi"
+  },
+  {
+    "ep": 45,
+    "chapters": "87-88",
+    "title": "Na thuật - Tát Đậu Thành Binh"
+  },
+  {
+    "ep": 46,
+    "chapters": "89-90",
+    "title": "Sơn cùng thủy tận, rầu vì hết cách"
+  },
+  {
+    "ep": 47,
+    "chapters": "91-92",
+    "title": "Liễu ám hoa minh giải thị nhân"
+  },
+  {
+    "ep": 48,
+    "chapters": "93-94",
+    "title": "Phía sau tấm màn đen, tay quá thơm"
+  },
+  {
+    "ep": 49,
+    "chapters": "95-96",
+    "title": "Đà Ẩu tiên thư"
+  },
+  {
+    "ep": 50,
+    "chapters": "97-98",
+    "title": "Hắn còn cứu được không?"
+  },
+  {
+    "ep": 51,
+    "chapters": "99-100",
+    "title": "Nguyên Dục Bát âm"
+  },
+  {
+    "ep": 52,
+    "chapters": "101-102",
+    "title": "Học cái xấu, chỉ cần một bước"
+  },
+  {
+    "ep": 53,
+    "chapters": "103-104",
+    "title": "Thiếu nữ trong lao tù"
+  },
+  {
+    "ep": 54,
+    "chapters": "105-106",
+    "title": "Chủ nhân Hòe Hoa cung"
+  },
+  {
+    "ep": 55,
+    "chapters": "107-108",
+    "title": "Mượn mạng xài tạm"
+  },
+  {
+    "ep": 56,
+    "chapters": "109-110",
+    "title": "Nhi nữ giang hồ bao quyến rũ"
+  },
+  {
+    "ep": 57,
+    "chapters": "111-112",
+    "title": "Nhổ cỏ phải tận gốc"
+  },
+  {
+    "ep": 58,
+    "chapters": "113-114",
+    "title": "Mang người cùng bay"
+  },
+  {
+    "ep": 59,
+    "chapters": "115-116",
+    "title": "Thiên Thần điện"
+  },
+  {
+    "ep": 60,
+    "chapters": "117-118",
+    "title": "Không chút ô dù, chưa hề làm ác"
+  },
+  {
+    "ep": 61,
+    "chapters": "119-120",
+    "title": "Thiên tử âm Đình"
+  },
+  {
+    "ep": 62,
+    "chapters": "121-122",
+    "title": "Tin tức tốt, tin tức xấu"
+  },
+  {
+    "ep": 63,
+    "chapters": "123-124",
+    "title": "Vô Thường"
+  },
+  {
+    "ep": 64,
+    "chapters": "125-126",
+    "title": "Vô Thường thật giả"
+  },
+  {
+    "ep": 65,
+    "chapters": "127-128",
+    "title": "Vực sâu Thương Ngô"
+  },
+  {
+    "ep": 66,
+    "chapters": "129-130",
+    "title": "Vạn sơn tôn Cửu Nghi"
+  },
+  {
+    "ep": 67,
+    "chapters": "131-132",
+    "title": "Nhập đạo trên Cửu Nghi sơn"
+  },
+  {
+    "ep": 68,
+    "chapters": "133-134",
+    "title": "Từng là cố nhân"
+  },
+  {
+    "ep": 69,
+    "chapters": "135-136",
+    "title": "Cực kỳ trùng hợp"
+  },
+  {
+    "ep": 70,
+    "chapters": "137-137",
+    "title": "Khởi nguồn của tà ác"
+  },
+  {
+    "ep": 71,
+    "chapters": "139-140",
+    "title": "Thân thể Vô Lậu"
+  },
+  {
+    "ep": 72,
+    "chapters": "141-142",
+    "title": "Thái Hư động cắt mộng ở rể"
+  },
+  {
+    "ep": 73,
+    "chapters": "143-144",
+    "title": "Thiếu niên họ Hứa có căn cốt tốt"
+  },
+  {
+    "ep": 74,
+    "chapters": "145-146",
+    "title": "Tiểu Phượng Tiên"
+  },
+  {
+    "ep": 75,
+    "chapters": "147-148",
+    "title": "Xảy ra chuyện lớn"
+  },
+  {
+    "ep": 76,
+    "chapters": "149-150",
+    "title": "Nhân gian vô địch"
+  },
+  {
+    "ep": 77,
+    "chapters": "151-152",
+    "title": "Ba ngàn năm qua ai viết sử?"
+  },
+  {
+    "ep": 78,
+    "chapters": "153-154",
+    "title": "Lão luyện"
+  },
+  {
+    "ep": 79,
+    "chapters": "155-156",
+    "title": "Quả đào đã hỏng"
+  },
+  {
+    "ep": 80,
+    "chapters": "157-158",
+    "title": "Phải trả giá ra sao"
+  },
+  {
+    "ep": 81,
+    "chapters": "159-160",
+    "title": "Trở về vẫn là thiếu niên"
+  },
+  {
+    "ep": 82,
+    "chapters": "161-162",
+    "title": "Đầu trâu mặt ngựa"
+  },
+  {
+    "ep": 83,
+    "chapters": "163-164",
+    "title": "Địa điểm phi thăng ở Vô Vọng sơn"
+  },
+  {
+    "ep": 84,
+    "chapters": "165-166",
+    "title": "Thầy trò tình thâm"
+  },
+  {
+    "ep": 85,
+    "chapters": "167-168",
+    "title": "Chu Tề Vân gửi thư"
+  },
+  {
+    "ep": 86,
+    "chapters": "169-170",
+    "title": "Đêm trước khi độ kiếp"
+  },
+  {
+    "ep": 87,
+    "chapters": "171-172",
+    "title": "Bắt cóc Thiên thần"
+  },
+  {
+    "ep": 88,
+    "chapters": "173-174",
+    "title": "Sấm sét rung trời, kiếp trong kiếp"
+  },
+  {
+    "ep": 89,
+    "chapters": "175-176",
+    "title": "Thiên kiếp có thể độ, nhân kiếp khó mà phòng"
+  },
+  {
+    "ep": 90,
+    "chapters": "177-178",
+    "title": "Không hổ là ngươi"
+  },
+  {
+    "ep": 91,
+    "chapters": "179-180",
+    "title": "Trường Sinh quyết chân chính"
+  },
+  {
+    "ep": 92,
+    "chapters": "181-182",
+    "title": "Mọi người đều có thể diện"
+  },
+  {
+    "ep": 93,
+    "chapters": "183-184",
+    "title": "Biển rộng vô ngần, sóng ngầm cuồn cuộn"
+  },
+  {
+    "ep": 94,
+    "chapters": "185-186",
+    "title": "Xưa nay không tu thiện quả"
+  },
+  {
+    "ep": 95,
+    "chapters": "187-188",
+    "title": "Ta có một muội muội"
+  },
+  {
+    "ep": 96,
+    "chapters": "189-190",
+    "title": "Nguyền rủa trường sinh"
+  },
+  {
+    "ep": 97,
+    "chapters": "191-192",
+    "title": "Nguyên gia ôn nhu hương"
+  },
+  {
+    "ep": 98,
+    "chapters": "193-194",
+    "title": "Chép vàng đâu phải vật trong ao"
+  },
+  {
+    "ep": 99,
+    "chapters": "195-196",
+    "title": "Cám dỗ của đại dược trường sinh"
+  },
+  {
+    "ep": 100,
+    "chapters": "197-198",
+    "title": "Thân tử hồn diệt, đạo khí trường tồn"
+  },
+  {
+    "ep": 101,
+    "chapters": "199-200",
+    "title": "Từ trong Thần Đô thứ hai nhìn ra"
+  },
+  {
+    "ep": 102,
+    "chapters": "201-202",
+    "title": "Nhân đêm tối tới hoàng cung nhìn trộm bí mật"
+  },
+  {
+    "ep": 103,
+    "chapters": "203-204",
+    "title": "Đường sống ở đâu"
+  },
+  {
+    "ep": 104,
+    "chapters": "205-206",
+    "title": "Biển lửa bỉ ngạn"
+  },
+  {
+    "ep": 105,
+    "chapters": "207-208",
+    "title": "Bất tử tiên dược"
+  },
+  {
+    "ep": 106,
+    "chapters": "209-210",
+    "title": "Giết tới Thạch phủ"
+  },
+  {
+    "ep": 107,
+    "chapters": "211-212",
+    "title": "Nhổ cỏ tận gốc"
+  },
+  {
+    "ep": 108,
+    "chapters": "213-214",
+    "title": "Tòa thành thất lạc"
+  },
+  {
+    "ep": 109,
+    "chapters": "215-216",
+    "title": "Tình yêu ba ngàn năm trước"
+  },
+  {
+    "ep": 110,
+    "chapters": "217-218",
+    "title": "Bí ẩn Ngôi Khư"
+  },
+  {
+    "ep": 111,
+    "chapters": "219-220",
+    "title": "Thiên ma đêm tập kích, chuông giáng chín tầng trời"
+  },
+  {
+    "ep": 112,
+    "chapters": "221-222",
+    "title": "Lão gia tử nghĩa bạc vân thiên"
+  },
+  {
+    "ep": 113,
+    "chapters": "223-224",
+    "title": "Vô địch"
+  },
+  {
+    "ep": 114,
+    "chapters": "225-226",
+    "title": "Hứa Ứng người Vũ Lăng"
+  },
+  {
+    "ep": 115,
+    "chapters": "227-228",
+    "title": "Ta muốn trời này không che được mắt ta"
+  },
+  {
+    "ep": 116,
+    "chapters": "229-230",
+    "title": "Phá giải bí ẩn lục bí"
+  },
+  {
+    "ep": 117,
+    "chapters": "231-232",
+    "title": "Luyện khí sĩ Từ Phúc"
+  },
+  {
+    "ep": 118,
+    "chapters": "233-234",
+    "title": "Thiên kiếp chặn đường phi thăng"
+  },
+  {
+    "ep": 119,
+    "chapters": "235-236",
+    "title": "Luyện khí sĩ phục hồi"
+  },
+  {
+    "ep": 120,
+    "chapters": "237-238",
+    "title": "âm và dương, người và bóng"
+  },
+  {
+    "ep": 121,
+    "chapters": "239-240",
+    "title": "Không, ngươi tới rất đúng lúc"
+  },
+  {
+    "ep": 122,
+    "chapters": "241-242",
+    "title": "Chân tướng của na pháp"
+  },
+  {
+    "ep": 123,
+    "chapters": "243-244",
+    "title": "Tuân theo lệnh trời, trấn áp đời đời"
+  },
+  {
+    "ep": 124,
+    "chapters": "245-246",
+    "title": "Tổ Long Thập Nhị Kim Nhân"
+  },
+  {
+    "ep": 125,
+    "chapters": "247-248",
+    "title": "Biến cố Bỉ Ngạn"
+  },
+  {
+    "ep": 126,
+    "chapters": "249-250",
+    "title": "Côn trùng Tà thần"
+  },
+  {
+    "ep": 127,
+    "chapters": "251-252",
+    "title": "Quyết Chiến Với Kim Nhân Hoàng Lăng"
+  },
+  {
+    "ep": 128,
+    "chapters": "253-254",
+    "title": "Đại Lễ Phục Sinh Tổ Long"
+  },
+  {
+    "ep": 129,
+    "chapters": "255-256",
+    "title": "Tránh vỏ dưa gặp vỏ dừa"
+  },
+  {
+    "ep": 130,
+    "chapters": "257-258",
+    "title": "Ứng gia"
+  },
+  {
+    "ep": 131,
+    "chapters": "259-260",
+    "title": "Cảm ứng Ngôi Khư"
+  },
+  {
+    "ep": 132,
+    "chapters": "261-262",
+    "title": "Ý chí người mẹ"
+  },
+  {
+    "ep": 133,
+    "chapters": "263-264",
+    "title": "Ngã ba cuộc đời"
+  },
+  {
+    "ep": 134,
+    "chapters": "265-266",
+    "title": "Vân Mộng trạch, Ẩn Long hiện"
+  },
+  {
+    "ep": 135,
+    "chapters": "267-268",
+    "title": "Nữ na tiên ẩn cư"
+  },
+  {
+    "ep": 136,
+    "chapters": "269-270",
+    "title": "Lời hứa ngàn vàng"
+  },
+  {
+    "ep": 137,
+    "chapters": "271-272",
+    "title": "Kế hoạch lô đỉnh"
+  },
+  {
+    "ep": 138,
+    "chapters": "273-274",
+    "title": "Lộ hết ra rồi"
+  },
+  {
+    "ep": 139,
+    "chapters": "275-276",
+    "title": "Giáng Tiên Kỳ Chu"
+  },
+  {
+    "ep": 140,
+    "chapters": "277-278",
+    "title": "Nguyên Đạo Tinh Tụy"
+  },
+  {
+    "ep": 141,
+    "chapters": "279-280",
+    "title": "Sư phụ ngươi không phải người tốt"
+  },
+  {
+    "ep": 142,
+    "chapters": "281-282",
+    "title": "Kẻ xui xẻo"
+  },
+  {
+    "ep": 143,
+    "chapters": "283-284",
+    "title": "Hóa ra ma đầu là ta"
+  },
+  {
+    "ep": 144,
+    "chapters": "285-286",
+    "title": "Thiên ngoại dị tộc"
+  },
+  {
+    "ep": 145,
+    "chapters": "287-289",
+    "title": "Đứa con của vận mệnh"
+  },
+  {
+    "ep": 146,
+    "chapters": "290-291",
+    "title": "Lệnh triệu tập của Thiên đạo"
+  },
+  {
+    "ep": 147,
+    "chapters": "292-293",
+    "title": "Mở lại Thiên lộ"
+  },
+  {
+    "ep": 148,
+    "chapters": "294-295",
+    "title": "Thiên phạt sát cơ: diệt thế"
+  },
+  {
+    "ep": 149,
+    "chapters": "296-297",
+    "title": "Ngươi mà xứng?"
+  },
+  {
+    "ep": 150,
+    "chapters": "298-299",
+    "title": "Chuyện khủng khiếp sắp tới"
+  },
+  {
+    "ep": 151,
+    "chapters": "300-301",
+    "title": "Ngươi chính là chuyện cực kỳ khủng khiếp đó"
+  },
+  {
+    "ep": 152,
+    "chapters": "302-303",
+    "title": "Thiên tử Thái sư"
+  },
+  {
+    "ep": 153,
+    "chapters": "304-305",
+    "title": "Thiên đạo thật giả"
+  },
+  {
+    "ep": 154,
+    "chapters": "306-307",
+    "title": "Thất học tạo vật"
+  },
+  {
+    "ep": 155,
+    "chapters": "308-309",
+    "title": "Người phi thăng cuối cùng"
+  },
+  {
+    "ep": 156,
+    "chapters": "310-311",
+    "title": "Tâm ta sáng"
+  },
+  {
+    "ep": 157,
+    "chapters": "312-313",
+    "title": "Ứng gia"
+  },
+  {
+    "ep": 158,
+    "chapters": "314-315",
+    "title": "Không còn trong trắng"
+  },
+  {
+    "ep": 159,
+    "chapters": "316-317",
+    "title": "Nghi là người quen cũ"
+  },
+  {
+    "ep": 160,
+    "chapters": "318-319",
+    "title": "Không quên không bỏ"
+  },
+  {
+    "ep": 161,
+    "chapters": "320-321",
+    "title": "Huyền Điểu từ trên trời hạ xuống, năm tháng như bài ca"
+  },
+  {
+    "ep": 162,
+    "chapters": "322-323",
+    "title": "Thời đại thiếu niên"
+  },
+  {
+    "ep": 163,
+    "chapters": "324-325",
+    "title": "Cắt rau hẹ của ngươi"
+  },
+  {
+    "ep": 164,
+    "chapters": "326-327",
+    "title": "Luận về rau hẹ"
+  },
+  {
+    "ep": 165,
+    "chapters": "328-329",
+    "title": "Trận chiến giữa hai quả chuông"
+  },
+  {
+    "ep": 166,
+    "chapters": "330-331",
+    "title": "Phá tượng thần trong lòng"
+  },
+  {
+    "ep": 167,
+    "chapters": "332-333",
+    "title": "Cá mè một lứa"
+  },
+  {
+    "ep": 168,
+    "chapters": "334-335",
+    "title": "Bên ngoài Thiên đạo"
+  },
+  {
+    "ep": 169,
+    "chapters": "336-337",
+    "title": "Thanh Bích đến chơi"
+  },
+  {
+    "ep": 170,
+    "chapters": "338-339",
+    "title": "Tà thần ngoại đạo dụ dỗ"
+  },
+  {
+    "ep": 171,
+    "chapters": "340-341",
+    "title": "Nhân gian vô địch, lĩnh vực lục tiên"
+  },
+  {
+    "ep": 172,
+    "chapters": "342-343",
+    "title": "Gặp lại muộn"
+  },
+  {
+    "ep": 173,
+    "chapters": "344-345",
+    "title": "Đao của Kim Bất Di"
+  },
+  {
+    "ep": 174,
+    "chapters": "346-347",
+    "title": "Tình duyên bất lão"
+  },
+  {
+    "ep": 175,
+    "chapters": "348-349",
+    "title": "Thần hàng"
+  },
+  {
+    "ep": 176,
+    "chapters": "350-351",
+    "title": "Bắt đầu từ võ đạo"
+  },
+  {
+    "ep": 177,
+    "chapters": "352-353",
+    "title": "Thiên ý quấy nhiễu"
+  },
+  {
+    "ep": 178,
+    "chapters": "354-355",
+    "title": "Võ Đạo Tiên Thiên"
+  },
+  {
+    "ep": 179,
+    "chapters": "356-357",
+    "title": "Võ đạo Bỉ Ngạn"
+  },
+  {
+    "ep": 180,
+    "chapters": "358-359",
+    "title": "Chiến Thần Bát Pháp"
+  },
+  {
+    "ep": 181,
+    "chapters": "360-361",
+    "title": "Người đầu tiên Võ Đạo Nguyên Thần"
+  },
+  {
+    "ep": 182,
+    "chapters": "362-363",
+    "title": "Nhưng nếu không có ánh sáng"
+  },
+  {
+    "ep": 183,
+    "chapters": "364-365",
+    "title": "Đao của Thiên Ý, thân thể ngàn kiếp"
+  },
+  {
+    "ep": 184,
+    "chapters": "366-367",
+    "title": "Đánh nổ Thiên Ý"
+  },
+  {
+    "ep": 185,
+    "chapters": "368-369",
+    "title": "Nếu có ánh sáng"
+  },
+  {
+    "ep": 186,
+    "chapters": "370-371",
+    "title": "Ngũ Sắc Tiên Sơn, lăng mộ Cửu Nghi"
+  },
+  {
+    "ep": 187,
+    "chapters": "372-373",
+    "title": "Tiên Thiên tầng chín vạn"
+  },
+  {
+    "ep": 188,
+    "chapters": "374-375",
+    "title": "Võ đạo diệt thần"
+  },
+  {
+    "ep": 189,
+    "chapters": "376-377",
+    "title": "Trùng đồng tứ mục, Bất Tử tiên thảo"
+  },
+  {
+    "ep": 190,
+    "chapters": "378-379",
+    "title": "Nếu có rượu"
+  },
+  {
+    "ep": 191,
+    "chapters": "380-381",
+    "title": "Kiếm đạo đệ nhất"
+  },
+  {
+    "ep": 192,
+    "chapters": "382-383",
+    "title": "Chúa tể cõi âm"
+  },
+  {
+    "ep": 193,
+    "chapters": "384-385",
+    "title": "Cái chết của Tiêu Khách"
+  },
+  {
+    "ep": 194,
+    "chapters": "386-387",
+    "title": "Chấp niệm bất tử"
+  },
+  {
+    "ep": 195,
+    "chapters": "388-389",
+    "title": "Thiên Số"
+  },
+  {
+    "ep": 196,
+    "chapters": "390-391",
+    "title": "Chém Thiên Thần, tế Chu công"
+  },
+  {
+    "ep": 197,
+    "chapters": "392-394",
+    "title": "Giết ngược lại"
+  },
+  {
+    "ep": 198,
+    "chapters": "395-396",
+    "title": "Lật đổ"
+  },
+  {
+    "ep": 199,
+    "chapters": "397-398",
+    "title": "Người tiền nhiệm phi thăng"
+  },
+  {
+    "ep": 200,
+    "chapters": "399-400",
+    "title": "Bầy côn trùng"
+  },
+  {
+    "ep": 201,
+    "chapters": "401-402",
+    "title": "Phong ấn ba ngàn năm"
+  },
+  {
+    "ep": 202,
+    "chapters": "403-404",
+    "title": "Lĩnh vực thất tiên"
+  },
+  {
+    "ep": 203,
+    "chapters": "405-406",
+    "title": "Đã thế làm tới cùng"
+  },
+  {
+    "ep": 204,
+    "chapters": "407-409",
+    "title": "Ắt thành nghiệp lớn"
+  },
+  {
+    "ep": 205,
+    "chapters": "410-411",
+    "title": "Bản lĩnh không cao nhưng rất phách lối"
+  },
+  {
+    "ep": 206,
+    "chapters": "412-413",
+    "title": "Thần thoại của ngươi"
+  },
+  {
+    "ep": 207,
+    "chapters": "414-414",
+    "title": "Lại tới Vọng Hương Đài"
+  },
+  {
+    "ep": 208,
+    "chapters": "415-415",
+    "title": "Lại tới Vọng Hương Đài 2 << KIM PHIẾU = BẠO CHƯƠNG>>"
+  },
+  {
+    "ep": 209,
+    "chapters": "416-417",
+    "title": "Thục Sơn kiếm môn"
+  },
+  {
+    "ep": 210,
+    "chapters": "418-419",
+    "title": "Tiên đạo ô nhiễm"
+  },
+  {
+    "ep": 211,
+    "chapters": "420-421",
+    "title": "Toàn quân bị diệt"
+  },
+  {
+    "ep": 212,
+    "chapters": "422-423",
+    "title": "Dùng võ hóa đạo"
+  },
+  {
+    "ep": 213,
+    "chapters": "424-426",
+    "title": "Thảm án kiếm môn"
+  },
+  {
+    "ep": 214,
+    "chapters": "427-428",
+    "title": "Đàm phán với Mạnh Bà"
+  },
+  {
+    "ep": 215,
+    "chapters": "429-430",
+    "title": "Na khí tranh chấp"
+  },
+  {
+    "ep": 216,
+    "chapters": "431-432",
+    "title": "Ta còn trên đời một ngày, các ngươi đều là hạ phẩm"
+  },
+  {
+    "ep": 217,
+    "chapters": "433-435",
+    "title": "Dưỡng sinh chủ"
+  },
+  {
+    "ep": 218,
+    "chapters": "436-437",
+    "title": "Thiếu niên nông thôn"
+  },
+  {
+    "ep": 219,
+    "chapters": "438-438",
+    "title": "Kiếm chủ"
+  },
+  {
+    "ep": 220,
+    "chapters": "439-439",
+    "title": "Kiếm chủ 2 << CẦU KIM PHIẾU >>"
+  },
+  {
+    "ep": 221,
+    "chapters": "440-440",
+    "title": "Kẻ thu hoạch ở kiếm môn 1 << KIM PHIẾU, PLEASE >>"
+  },
+  {
+    "ep": 222,
+    "chapters": "441-441",
+    "title": "Kẻ thu hoạch ở kiếm môn 2 << Kim Phiếu nhiều sẽ có boom >>"
+  },
+  {
+    "ep": 223,
+    "chapters": "442-443",
+    "title": "Kiếm đạo vô thượng"
+  },
+  {
+    "ep": 224,
+    "chapters": "444-445",
+    "title": "Đạo của kẻ tạm bợ"
+  },
+  {
+    "ep": 225,
+    "chapters": "446-448",
+    "title": "Bay lượn đi, Kim Bất Di"
+  },
+  {
+    "ep": 226,
+    "chapters": "449-450",
+    "title": "Đại Nhật chân kinh"
+  },
+  {
+    "ep": 227,
+    "chapters": "451-452",
+    "title": "Tiên kiếm tru thần"
+  },
+  {
+    "ep": 228,
+    "chapters": "453-454",
+    "title": "Thiên thần nguyên bản"
+  },
+  {
+    "ep": 229,
+    "chapters": "455-456",
+    "title": "Thần linh tuyết sơn"
+  },
+  {
+    "ep": 230,
+    "chapters": "457-458",
+    "title": "Sát tâm nổi lên"
+  },
+  {
+    "ep": 231,
+    "chapters": "459-461",
+    "title": "Hình thần câu diệt"
+  },
+  {
+    "ep": 232,
+    "chapters": "462-463",
+    "title": "Tiên trùng"
+  },
+  {
+    "ep": 233,
+    "chapters": "464-465",
+    "title": "Thượng thần Lục Ngô"
+  },
+  {
+    "ep": 234,
+    "chapters": "466-467",
+    "title": "Lục Ngô không đáng tin cậy"
+  },
+  {
+    "ep": 235,
+    "chapters": "468-469",
+    "title": "Thiếu nữ và Thanh Loan"
+  },
+  {
+    "ep": 236,
+    "chapters": "470-471",
+    "title": "Bên dưới Thiên đạo"
+  },
+  {
+    "ep": 237,
+    "chapters": "472-473",
+    "title": "Báo thù rửa hận"
+  },
+  {
+    "ep": 238,
+    "chapters": "474-475",
+    "title": "Trăng sáng trên Côn Lôn, truy tìm kẻ trộm mộ"
+  },
+  {
+    "ep": 239,
+    "chapters": "476-477",
+    "title": "Để lộ sơ hở"
+  },
+  {
+    "ep": 240,
+    "chapters": "478-479",
+    "title": "Võ Đạo đỉnh phong"
+  },
+  {
+    "ep": 241,
+    "chapters": "480-481",
+    "title": "Võ Đạo Phi Thăng pháp"
+  },
+  {
+    "ep": 242,
+    "chapters": "482-483",
+    "title": "Thúc thúc"
+  },
+  {
+    "ep": 243,
+    "chapters": "484-485",
+    "title": "Người đồng đạo"
+  },
+  {
+    "ep": 244,
+    "chapters": "486-487",
+    "title": "Thần lực của Tây Vương Mẫu"
+  },
+  {
+    "ep": 245,
+    "chapters": "488-490",
+    "title": "Dao Trì tiên thủy"
+  },
+  {
+    "ep": 246,
+    "chapters": "491-492",
+    "title": "Thanh Loan giã thuốc, răng môi lưu hương"
+  },
+  {
+    "ep": 247,
+    "chapters": "493-494",
+    "title": "Hồi tưởng ba ngàn năm"
+  },
+  {
+    "ep": 248,
+    "chapters": "495-496",
+    "title": "Na tổ Ngọc Hư cung"
+  },
+  {
+    "ep": 249,
+    "chapters": "497-498",
+    "title": "Khách trên thuyền của Trúc Thiên công"
+  },
+  {
+    "ep": 250,
+    "chapters": "499-500",
+    "title": "Đan dược phi thăng hoàn thành"
+  },
+  {
+    "ep": 251,
+    "chapters": "501-502",
+    "title": "Cơ huynh, trao đổi chút đi"
+  },
+  {
+    "ep": 252,
+    "chapters": "503-504",
+    "title": "Đám ô hợp tập kết"
+  },
+  {
+    "ep": 253,
+    "chapters": "505-506",
+    "title": "Mở Ngọc Hư cung"
+  },
+  {
+    "ep": 254,
+    "chapters": "507-508",
+    "title": "Luyện người thành đại dược"
+  },
+  {
+    "ep": 255,
+    "chapters": "509-510",
+    "title": "Côn Lôn Hứa gia"
+  },
+  {
+    "ep": 256,
+    "chapters": "511-513",
+    "title": "Từ Phúc phục hồi"
+  },
+  {
+    "ep": 257,
+    "chapters": "514-515",
+    "title": "Chém na tổ, cắt nhân quả"
+  },
+  {
+    "ep": 258,
+    "chapters": "516-517",
+    "title": "Tôn kính như thần"
+  },
+  {
+    "ep": 259,
+    "chapters": "518-519",
+    "title": "Võ Đạo Đại Đế"
+  },
+  {
+    "ep": 260,
+    "chapters": "520-521",
+    "title": "Tiên đạo chúc phúc, một người phi thăng"
+  },
+  {
+    "ep": 261,
+    "chapters": "522-523",
+    "title": "Từ Phúc độ kiếp, ký ức nổi lên"
+  },
+  {
+    "ep": 262,
+    "chapters": "524-525",
+    "title": "Thiên cơ bất khả lộ"
+  },
+  {
+    "ep": 263,
+    "chapters": "526-527",
+    "title": "Chính đạo trong lòng"
+  },
+  {
+    "ep": 264,
+    "chapters": "528-529",
+    "title": "Côn Lôn"
+  },
+  {
+    "ep": 265,
+    "chapters": "530-531",
+    "title": "Vạn Thần Chi Mẫu khôi phục"
+  },
+  {
+    "ep": 266,
+    "chapters": "532-533",
+    "title": "A Phúc ngốc nghếch"
+  },
+  {
+    "ep": 267,
+    "chapters": "534-535",
+    "title": "Đất tổ Côn Lôn"
+  },
+  {
+    "ep": 268,
+    "chapters": "536-537",
+    "title": "Ta cũng bất phàm"
+  },
+  {
+    "ep": 269,
+    "chapters": "538-540",
+    "title": "Tâm lực vô thượng, một cú thiết quyền"
+  },
+  {
+    "ep": 270,
+    "chapters": "541-542",
+    "title": "Thanh lý môn hộ"
+  },
+  {
+    "ep": 271,
+    "chapters": "543-544",
+    "title": "Tại hạ Cố Phi Ngư, đây là tiện nội"
+  },
+  {
+    "ep": 272,
+    "chapters": "545-547",
+    "title": "Bảy lần phi thăng"
+  },
+  {
+    "ep": 273,
+    "chapters": "548-549",
+    "title": "Đoạt Hỗn Độn Nê Hoàn"
+  },
+  {
+    "ep": 274,
+    "chapters": "550-551",
+    "title": "Lột da tróc thịt hồn không sợ, chân linh bất diệt lại tái sinh"
+  },
+  {
+    "ep": 275,
+    "chapters": "552-553",
+    "title": "Vì phi thăng nào đâu sợ chết, Thập Nhị Trọng Lâu kiếm tiên tung"
+  },
+  {
+    "ep": 276,
+    "chapters": "554-555",
+    "title": "Săn lùng Hứa Ứng"
+  },
+  {
+    "ep": 277,
+    "chapters": "556-558",
+    "title": "Nguyên Thủy Thiên Thần"
+  },
+  {
+    "ep": 278,
+    "chapters": "559-560",
+    "title": "Kế hoạch thay thế Thiên đạo"
+  },
+  {
+    "ep": 279,
+    "chapters": "561-562",
+    "title": "Hứa đạo hữu, kết thiện duyên nào"
+  },
+  {
+    "ep": 280,
+    "chapters": "563-564",
+    "title": "Bắc âm Đại Đế"
+  },
+  {
+    "ep": 281,
+    "chapters": "565-566",
+    "title": "Bắc âm vận dụng Tam Sinh Thạch"
+  },
+  {
+    "ep": 282,
+    "chapters": "567-569",
+    "title": "Chân thành hướng tới, sắt đá không dời"
+  },
+  {
+    "ep": 283,
+    "chapters": "570-571",
+    "title": "Thiên thần hạ giới"
+  },
+  {
+    "ep": 284,
+    "chapters": "572-573",
+    "title": "Nguyên Thần Thập Nhị Chinh"
+  },
+  {
+    "ep": 285,
+    "chapters": "574-575",
+    "title": "Cái chết của Thiên Cơ Thượng Thần"
+  },
+  {
+    "ep": 286,
+    "chapters": "576-577",
+    "title": "Cho ngươi được thống khoái"
+  },
+  {
+    "ep": 287,
+    "chapters": "578-579",
+    "title": "Giết người nên tru tâm"
+  },
+  {
+    "ep": 288,
+    "chapters": "580-581",
+    "title": "Trả lại gấp trăm lần"
+  },
+  {
+    "ep": 289,
+    "chapters": "582-583",
+    "title": "Thần linh Tương Ngô, con gái Tương Tương"
+  },
+  {
+    "ep": 290,
+    "chapters": "584-586",
+    "title": "Tương Nữ động lòng vì ai?"
+  },
+  {
+    "ep": 291,
+    "chapters": "587-587",
+    "title": "Ý loạn tình mê"
+  },
+  {
+    "ep": 292,
+    "chapters": "588-590",
+    "title": "Thấy được tương lai"
+  },
+  {
+    "ep": 293,
+    "chapters": "591-592",
+    "title": "Chậm một chút cho quả nhân"
+  },
+  {
+    "ep": 294,
+    "chapters": "593-594",
+    "title": "Khống chế Thiên đạo"
+  },
+  {
+    "ep": 295,
+    "chapters": "595-596",
+    "title": "Đạo tràng chưởng thiên uy"
+  },
+  {
+    "ep": 296,
+    "chapters": "597-599",
+    "title": "Hoàng Thần"
+  },
+  {
+    "ep": 297,
+    "chapters": "600-601",
+    "title": "Ngoại Thần Trọng Tiêu"
+  },
+  {
+    "ep": 298,
+    "chapters": "602-603",
+    "title": "Chân Thần"
+  },
+  {
+    "ep": 299,
+    "chapters": "604-605",
+    "title": "Ứng gia hạ giới"
+  },
+  {
+    "ep": 300,
+    "chapters": "606-607",
+    "title": "Thần Vương Thiên đạo"
+  },
+  {
+    "ep": 301,
+    "chapters": "608-610",
+    "title": "Đế uy"
+  },
+  {
+    "ep": 302,
+    "chapters": "611-612",
+    "title": "Tứ đại Thần Vương bố trí mai phục"
+  },
+  {
+    "ep": 303,
+    "chapters": "613-614",
+    "title": "Thằng ngốc giải đáp"
+  },
+  {
+    "ep": 304,
+    "chapters": "615-617",
+    "title": "Ngón nắm lôi đình, giáng ba ngàn Thiên đạo; tay cầm bầu trời, kéo áo choàng kiếp vân"
+  },
+  {
+    "ep": 305,
+    "chapters": "618-619",
+    "title": "Sư tỷ lấy đầu chó của ngươi"
+  },
+  {
+    "ep": 306,
+    "chapters": "620-621",
+    "title": "Báo thù"
+  },
+  {
+    "ep": 307,
+    "chapters": "622-624",
+    "title": "Thốn thảo chi tâm, phó dữ xuân huy"
+  },
+  {
+    "ep": 308,
+    "chapters": "625-626",
+    "title": "Gặt hái toàn thiên hạ"
+  },
+  {
+    "ep": 309,
+    "chapters": "627-628",
+    "title": "Đều trong hũ của ta"
+  },
+  {
+    "ep": 310,
+    "chapters": "629-630",
+    "title": "Hoàng hôn cho thời đại gặt hái"
+  },
+  {
+    "ep": 311,
+    "chapters": "631-632",
+    "title": "Không cần để ý tới hắn"
+  },
+  {
+    "ep": 312,
+    "chapters": "633-634",
+    "title": "Người gặt hái cuối cùng"
+  },
+  {
+    "ep": 313,
+    "chapters": "635-636",
+    "title": "Nam nhân nốt ruồi giọt lệ"
+  },
+  {
+    "ep": 314,
+    "chapters": "637-639",
+    "title": "Thủ lĩnh chính đạo"
+  },
+  {
+    "ep": 315,
+    "chapters": "640-641",
+    "title": "Thiên kiêu"
+  },
+  {
+    "ep": 316,
+    "chapters": "642-643",
+    "title": "Thần Vương giáng phạt"
+  },
+  {
+    "ep": 317,
+    "chapters": "644-645",
+    "title": "Thiên Đạo phi thăng"
+  },
+  {
+    "ep": 318,
+    "chapters": "646-647",
+    "title": "Bồng Lai tiên cảnh"
+  },
+  {
+    "ep": 319,
+    "chapters": "648-649",
+    "title": "Hải vực thần bí"
+  },
+  {
+    "ep": 320,
+    "chapters": "650-651",
+    "title": "Khách tới từ Quỷ Khư"
+  },
+  {
+    "ep": 321,
+    "chapters": "652-653",
+    "title": "Đệ Cửu Tiên Vương"
+  },
+  {
+    "ep": 322,
+    "chapters": "654-655",
+    "title": "Lên thuyền, thuyền lật"
+  },
+  {
+    "ep": 323,
+    "chapters": "656-657",
+    "title": "Táng Đạo vừa hiện hiển vạn đạo tắt"
+  },
+  {
+    "ep": 324,
+    "chapters": "658-660",
+    "title": "Tiên tử chạy trốn trong đêm"
+  },
+  {
+    "ep": 325,
+    "chapters": "661-664",
+    "title": "Khởi nguồn của Ngụy Tiên"
+  },
+  {
+    "ep": 326,
+    "chapters": "665-667",
+    "title": "Bồng Lai Thần bà"
+  },
+  {
+    "ep": 327,
+    "chapters": "668-670",
+    "title": "Tình duyên"
+  },
+  {
+    "ep": 328,
+    "chapters": "671-673",
+    "title": "Thiên đạo hoàn chỉnh"
+  },
+  {
+    "ep": 329,
+    "chapters": "674-676",
+    "title": "Hóa thân Bồng Lai"
+  },
+  {
+    "ep": 330,
+    "chapters": "677-680",
+    "title": "Thái âm Hư Thiên công"
+  },
+  {
+    "ep": 331,
+    "chapters": "681-683",
+    "title": "Nguyên thần của ta không thuần khiết"
+  },
+  {
+    "ep": 332,
+    "chapters": "684-687",
+    "title": "Tiên mộ"
+  },
+  {
+    "ep": 333,
+    "chapters": "688-690",
+    "title": "Thần quan nhật nguyệt, đạo tâm vấn ma"
+  },
+  {
+    "ep": 334,
+    "chapters": "691-693",
+    "title": "Vàng thau lẫn lộn"
+  },
+  {
+    "ep": 335,
+    "chapters": "694-696",
+    "title": "Giúp đỡ theo thiện chí, lần sau không thể lặp lại"
+  },
+  {
+    "ep": 336,
+    "chapters": "697-700",
+    "title": "Đạo vốn vô cực, thiên địa nguyên thần"
+  },
+  {
+    "ep": 337,
+    "chapters": "701-703",
+    "title": "Sở Thiên Đô thật, Sở Thiên Đô giả"
+  },
+  {
+    "ep": 338,
+    "chapters": "704-707",
+    "title": "Tiên giới báo thù"
+  },
+  {
+    "ep": 339,
+    "chapters": "708-710",
+    "title": "Ta không giả bộ nữa"
+  },
+  {
+    "ep": 340,
+    "chapters": "711-713",
+    "title": "Tiên không phải tiên, ma không phải ma"
+  },
+  {
+    "ep": 341,
+    "chapters": "714-716",
+    "title": "Đạo tâm quang minh"
+  },
+  {
+    "ep": 342,
+    "chapters": "717-720",
+    "title": "Linh lung chư thiên bạn ngã tâm"
+  },
+  {
+    "ep": 343,
+    "chapters": "721-723",
+    "title": "Phá dỡ Ma Vực"
+  },
+  {
+    "ep": 344,
+    "chapters": "724-727",
+    "title": "Có ngày phi thăng giết tận trời"
+  },
+  {
+    "ep": 345,
+    "chapters": "728-730",
+    "title": "Ly Hận thiên Đâu Suất cung"
+  },
+  {
+    "ep": 346,
+    "chapters": "731-733",
+    "title": "Lấy gùi bỏ ngọc"
+  },
+  {
+    "ep": 347,
+    "chapters": "734-736",
+    "title": "Tổ đình tứ thánh"
+  },
+  {
+    "ep": 348,
+    "chapters": "737-740",
+    "title": "Tru tâm"
+  },
+  {
+    "ep": 349,
+    "chapters": "741-743",
+    "title": "Săn bắn Tiểu Thiên Tôn"
+  },
+  {
+    "ep": 350,
+    "chapters": "744-747",
+    "title": "Thần công thất chuyển"
+  },
+  {
+    "ep": 351,
+    "chapters": "748-750",
+    "title": "Đoạt xá Tiểu Thiên Tôn"
+  },
+  {
+    "ep": 352,
+    "chapters": "751-753",
+    "title": "Thiên Tôn"
+  },
+  {
+    "ep": 353,
+    "chapters": "754-757",
+    "title": "Vũ trang đỉnh phong"
+  },
+  {
+    "ep": 354,
+    "chapters": "758-760",
+    "title": "Thần uy vẫn đó"
+  },
+  {
+    "ep": 355,
+    "chapters": "761-763",
+    "title": "Thái âm Hư Thiên công chính tông"
+  },
+  {
+    "ep": 356,
+    "chapters": "764-767",
+    "title": "Đạo hạnh kém một phần, công pháp kém mười lần"
+  },
+  {
+    "ep": 357,
+    "chapters": "768-770",
+    "title": "Diễm Chân Quân"
+  },
+  {
+    "ep": 358,
+    "chapters": "771-774",
+    "title": "Bích Du cung đâm tiểu nhân"
+  },
+  {
+    "ep": 359,
+    "chapters": "775-777",
+    "title": "Vô thượng kiếm đạo, Tru Tiên!"
+  },
+  {
+    "ep": 360,
+    "chapters": "778-780",
+    "title": "Ngũ Liễu đạo nhân"
+  },
+  {
+    "ep": 361,
+    "chapters": "781-783",
+    "title": "Bằng hữu trong kiếp đầu"
+  },
+  {
+    "ep": 362,
+    "chapters": "784-786",
+    "title": "Phá hoại chuyện tốt của ta"
+  },
+  {
+    "ep": 363,
+    "chapters": "787-790",
+    "title": "Tổ đình phản kích"
+  },
+  {
+    "ep": 364,
+    "chapters": "791-793",
+    "title": "Mặt nạ Tiểu Thiên Tôn"
+  },
+  {
+    "ep": 365,
+    "chapters": "794-796",
+    "title": "Không biết làm sao"
+  },
+  {
+    "ep": 366,
+    "chapters": "797-799",
+    "title": "Càng thổi xác càng rơi"
+  },
+  {
+    "ep": 367,
+    "chapters": "800-803",
+    "title": "Ta muốn giết ngươi, Hứa Ứng cũng chẳng cứu được"
+  },
+  {
+    "ep": 368,
+    "chapters": "804-806",
+    "title": "Tro tàn lại cháy, duyên tâm chưa diệt"
+  },
+  {
+    "ep": 369,
+    "chapters": "807-809",
+    "title": "Cố nhân"
+  },
+  {
+    "ep": 370,
+    "chapters": "810-813",
+    "title": "Trùng tai"
+  },
+  {
+    "ep": 371,
+    "chapters": "814-816",
+    "title": "Trong Quỷ Khư có thứ cực kỳ khủng khiếp"
+  },
+  {
+    "ep": 372,
+    "chapters": "817-819",
+    "title": "Cắt đi mọc lại"
+  },
+  {
+    "ep": 373,
+    "chapters": "820-823",
+    "title": "Đế tinh bồng bềnh, Huỳnh Hặc cao xa"
+  },
+  {
+    "ep": 374,
+    "chapters": "824-826",
+    "title": "Tàn tích hợp đạo, Hứa Nhị Cẩu Tử"
+  },
+  {
+    "ep": 375,
+    "chapters": "827-829",
+    "title": "Tổ Đình đạo môn"
+  },
+  {
+    "ep": 376,
+    "chapters": "830-832",
+    "title": "Võ đạo Bỉ Ngạn"
+  },
+  {
+    "ep": 377,
+    "chapters": "833-835",
+    "title": "Diệu dụng của Kim Cương trác"
+  },
+  {
+    "ep": 378,
+    "chapters": "836-839",
+    "title": "Động thiên Tiên giới"
+  },
+  {
+    "ep": 379,
+    "chapters": "840-842",
+    "title": "Cảnh giới thứ tư"
+  },
+  {
+    "ep": 380,
+    "chapters": "843-845",
+    "title": "Đại Lôi âm tự"
+  },
+  {
+    "ep": 381,
+    "chapters": "846-848",
+    "title": "Lôi âm tự có quỷ"
+  },
+  {
+    "ep": 382,
+    "chapters": "849-852",
+    "title": "Cửu Thiên Thập Địa Phá Ma quyết"
+  },
+  {
+    "ep": 383,
+    "chapters": "853-855",
+    "title": "Cướp đoạt chí bảo Thiên đạo"
+  },
+  {
+    "ep": 384,
+    "chapters": "856-859",
+    "title": "Quỷ dị tái hiện"
+  },
+  {
+    "ep": 385,
+    "chapters": "860-862",
+    "title": "Người thu hoạch chung cực"
+  },
+  {
+    "ep": 386,
+    "chapters": "863-865",
+    "title": "Trong lời nói có độc"
+  },
+  {
+    "ep": 387,
+    "chapters": "866-869",
+    "title": "Lời nói gió bay"
+  },
+  {
+    "ep": 388,
+    "chapters": "870-872",
+    "title": "Cổ Phật"
+  },
+  {
+    "ep": 389,
+    "chapters": "873-876",
+    "title": "Võ Đạo trảm thần"
+  },
+  {
+    "ep": 390,
+    "chapters": "877-879",
+    "title": "Đồng bệnh tương liên"
+  },
+  {
+    "ep": 391,
+    "chapters": "880-882",
+    "title": "Ngọc Hư Hứa công tử"
+  },
+  {
+    "ep": 392,
+    "chapters": "883-885",
+    "title": "Tiên Hạc đồng tử"
+  },
+  {
+    "ep": 393,
+    "chapters": "886-888",
+    "title": "Mộng trường sinh đứt đoạn, hậu hoạn lưu muôn đời"
+  },
+  {
+    "ep": 394,
+    "chapters": "889-891",
+    "title": "Trở lại Côn Lôn"
+  },
+  {
+    "ep": 395,
+    "chapters": "892-894",
+    "title": "Nữ tiên"
+  },
+  {
+    "ep": 396,
+    "chapters": "895-897",
+    "title": "Ngươi muốn lật trời?"
+  },
+  {
+    "ep": 397,
+    "chapters": "898-901",
+    "title": "Trấn áp hết thảy"
+  },
+  {
+    "ep": 398,
+    "chapters": "902-904",
+    "title": "Xưa nay không nuốt lời"
+  },
+  {
+    "ep": 399,
+    "chapters": "905-907",
+    "title": "Côn Lôn Ngọc Hư cung"
+  },
+  {
+    "ep": 400,
+    "chapters": "908-910",
+    "title": "Mời thần thì dễ, tiễn thần lại khó"
+  },
+  {
+    "ep": 401,
+    "chapters": "911-914",
+    "title": "Tự mang nhân quả"
+  },
+  {
+    "ep": 402,
+    "chapters": "915-917",
+    "title": "Lại về Nguyên Thú"
+  },
+  {
+    "ep": 403,
+    "chapters": "918-920",
+    "title": "Ngọc Hồ chân nhân lật xe"
+  },
+  {
+    "ep": 404,
+    "chapters": "921-924",
+    "title": "Bái kiến cố nhân"
+  },
+  {
+    "ep": 405,
+    "chapters": "925-927",
+    "title": "Tạm biệt tuổi niên thiếu"
+  },
+  {
+    "ep": 406,
+    "chapters": "928-930",
+    "title": "Tàn kiếm, Minh đao"
+  },
+  {
+    "ep": 407,
+    "chapters": "931-934",
+    "title": "Hư Hoàng"
+  },
+  {
+    "ep": 408,
+    "chapters": "935-937",
+    "title": "Đạo Thụ"
+  },
+  {
+    "ep": 409,
+    "chapters": "938-940",
+    "title": "Yêu tộc Trấn Ma lục"
+  },
+  {
+    "ep": 410,
+    "chapters": "941-944",
+    "title": "Tràng hạt Phật Tổ"
+  },
+  {
+    "ep": 411,
+    "chapters": "945-947",
+    "title": "Vung quyền chém Thần Vương"
+  },
+  {
+    "ep": 412,
+    "chapters": "948-950",
+    "title": "Không học được thì giết ngươi"
+  },
+  {
+    "ep": 413,
+    "chapters": "951-953",
+    "title": "Đế tử Kim Bất Di"
+  },
+  {
+    "ep": 414,
+    "chapters": "954-957",
+    "title": "La Phong Lục Thiên cung"
+  },
+  {
+    "ep": 415,
+    "chapters": "958-960",
+    "title": "Thập đại Thần Đế"
+  },
+  {
+    "ep": 416,
+    "chapters": "961-963",
+    "title": "Cứu Khổ Thiên Tôn"
+  },
+  {
+    "ep": 417,
+    "chapters": "964-966",
+    "title": "Quy Đạo Ngọc Bàn"
+  },
+  {
+    "ep": 418,
+    "chapters": "967-969",
+    "title": "Tình cảm phai nhạt"
+  },
+  {
+    "ep": 419,
+    "chapters": "970-973",
+    "title": "Diện mạo thật sự của Quỷ Khư"
+  },
+  {
+    "ep": 420,
+    "chapters": "974-976",
+    "title": "Lai lịch của Quỷ Khư"
+  },
+  {
+    "ep": 421,
+    "chapters": "977-979",
+    "title": "Triều cường Thiên ma"
+  },
+  {
+    "ep": 422,
+    "chapters": "980-982",
+    "title": "Tốt, cũng là tội"
+  },
+  {
+    "ep": 423,
+    "chapters": "983-985",
+    "title": "Tình thân"
+  },
+  {
+    "ep": 424,
+    "chapters": "986-989",
+    "title": "Không sai, ta trộm"
+  },
+  {
+    "ep": 425,
+    "chapters": "990-993",
+    "title": "Thiên Tiên quyết đấu"
+  },
+  {
+    "ep": 426,
+    "chapters": "994-996",
+    "title": "Tâm địa thâm độc"
+  },
+  {
+    "ep": 427,
+    "chapters": "997-1000",
+    "title": "Tiên giới đệ nhất thần toán"
+  },
+  {
+    "ep": 428,
+    "chapters": "1001-1003",
+    "title": "Tạo hóa chi khí"
+  },
+  {
+    "ep": 429,
+    "chapters": "1004-1006",
+    "title": "Tạo Hóa thần tú, gân khu Thánh Thể"
+  },
+  {
+    "ep": 430,
+    "chapters": "1007-1010",
+    "title": "Mời thần thì dễ, tiễn thần lại khó"
+  },
+  {
+    "ep": 431,
+    "chapters": "1011-1013",
+    "title": "Cha từ nữ hiếu"
+  },
+  {
+    "ep": 432,
+    "chapters": "1014-1017",
+    "title": "Chí khí chưa cạn, nghiệp hóa đốt thân tàn"
+  },
+  {
+    "ep": 433,
+    "chapters": "1018-1020",
+    "title": "Phật tử Tế Giác"
+  },
+  {
+    "ep": 434,
+    "chapters": "1021-1023",
+    "title": "Trở lại Doanh Châu"
+  },
+  {
+    "ep": 435,
+    "chapters": "1024-1026",
+    "title": "Bát tự đại chú"
+  },
+  {
+    "ep": 436,
+    "chapters": "1027-1029",
+    "title": "Kiếm Quân Cửu Yếu"
+  },
+  {
+    "ep": 437,
+    "chapters": "1030-1032",
+    "title": "Thiên Hải, giới bi"
+  },
+  {
+    "ep": 438,
+    "chapters": "1033-1035",
+    "title": "Ta không bằng ta"
+  },
+  {
+    "ep": 439,
+    "chapters": "1036-1039",
+    "title": "Một ngày bi kịch của Ninh Thanh"
+  },
+  {
+    "ep": 440,
+    "chapters": "1040-1042",
+    "title": "Chẳng phải mạnh hơn à?"
+  },
+  {
+    "ep": 441,
+    "chapters": "1043-1045",
+    "title": "Côn Lôn Thần Kiều"
+  },
+  {
+    "ep": 442,
+    "chapters": "1046-1048",
+    "title": "Thái Hư chi cảnh"
+  },
+  {
+    "ep": 443,
+    "chapters": "1049-1052",
+    "title": "Ma tính trời sinh"
+  },
+  {
+    "ep": 444,
+    "chapters": "1053-1055",
+    "title": "Chúa tể Thiên đạo"
+  },
+  {
+    "ep": 445,
+    "chapters": "1056-1059",
+    "title": "Ai cũng đừng hòng phi thăng!"
+  },
+  {
+    "ep": 446,
+    "chapters": "1060-1062",
+    "title": "Vượt biên"
+  },
+  {
+    "ep": 447,
+    "chapters": "1063-1066",
+    "title": "Cực Lạc thế giới, Tây Thiên tịnh thổ"
+  },
+  {
+    "ep": 448,
+    "chapters": "1067-1069",
+    "title": "Tà Phật và Phật"
+  },
+  {
+    "ep": 449,
+    "chapters": "1070-1072",
+    "title": "Nói đánh chết ngươi, thì phải đánh chết ngươi"
+  },
+  {
+    "ep": 450,
+    "chapters": "1073-1076",
+    "title": "Mộng trường sinh đứt đoạn, hậu hoạn lưu vô tận"
+  },
+  {
+    "ep": 451,
+    "chapters": "1077-1079",
+    "title": "Đãng Ma Thiên Tôn"
+  },
+  {
+    "ep": 452,
+    "chapters": "1080-1082",
+    "title": "Tay chân đệ nhất Tiên Đình"
+  },
+  {
+    "ep": 453,
+    "chapters": "1083-1085",
+    "title": "Ta muốn thấy trùm thổ phỉ Hứa Thiên Tôn"
+  },
+  {
+    "ep": 454,
+    "chapters": "1086-1088",
+    "title": "Tứ Thánh Chân Quân"
+  },
+  {
+    "ep": 455,
+    "chapters": "1089-1091",
+    "title": "Không muốn chết cút ngay!"
+  },
+  {
+    "ep": 456,
+    "chapters": "1092-1095",
+    "title": "Trêu đùa Đế Quân"
+  },
+  {
+    "ep": 457,
+    "chapters": "1096-1098",
+    "title": "Cửu bảo tề tụ"
+  },
+  {
+    "ep": 458,
+    "chapters": "1099-1101",
+    "title": "Hứa lão cẩu phải chết!"
+  },
+  {
+    "ep": 459,
+    "chapters": "1102-1104",
+    "title": "Tổ Đình Thiên đạo"
+  },
+  {
+    "ep": 460,
+    "chapters": "1105-1107",
+    "title": "Soán vị Tổ Thần"
+  },
+  {
+    "ep": 461,
+    "chapters": "1108-1111",
+    "title": "Đế Tử tranh đoạt"
+  },
+  {
+    "ep": 462,
+    "chapters": "1112-1114",
+    "title": "Giúp ta chặt một đao"
+  },
+  {
+    "ep": 463,
+    "chapters": "1115-1117",
+    "title": "Một thùng đánh tan"
+  },
+  {
+    "ep": 464,
+    "chapters": "1118-1120",
+    "title": "Vung đao hàng phục tâm viên"
+  },
+  {
+    "ep": 465,
+    "chapters": "1121-1124",
+    "title": "Xách thùng chạy trốn"
+  },
+  {
+    "ep": 466,
+    "chapters": "1125-1127",
+    "title": "Đấu Bộ tập kích"
+  },
+  {
+    "ep": 467,
+    "chapters": "1128-1130",
+    "title": "Kiêu hùng Hứa Ứng"
+  },
+  {
+    "ep": 468,
+    "chapters": "1131-1133",
+    "title": "Hình thái cuối cùng"
+  },
+  {
+    "ep": 469,
+    "chapters": "1134-1137",
+    "title": "Đạo cao một thước, công cao gấp mười"
+  },
+  {
+    "ep": 470,
+    "chapters": "1138-1140",
+    "title": "Trâm cài tóc"
+  },
+  {
+    "ep": 471,
+    "chapters": "1141-1144",
+    "title": "Bí mật của trâm cài tóc"
+  },
+  {
+    "ep": 472,
+    "chapters": "1145-1147",
+    "title": "Cha già"
+  },
+  {
+    "ep": 473,
+    "chapters": "1148-1150",
+    "title": "Hứa Tĩnh gặp Lục Nguyên"
+  },
+  {
+    "ep": 474,
+    "chapters": "1151-1154",
+    "title": "Thái Thượng hóa đạo"
+  },
+  {
+    "ep": 475,
+    "chapters": "1155-1157",
+    "title": "Thượng thác thân, tư dục tà"
+  },
+  {
+    "ep": 476,
+    "chapters": "1158-1160",
+    "title": "Đả phá minh ngoan tu ngộ không"
+  },
+  {
+    "ep": 477,
+    "chapters": "1161-1163",
+    "title": "Nghịch tử"
+  },
+  {
+    "ep": 478,
+    "chapters": "1164-1167",
+    "title": "Phá hủy!"
+  },
+  {
+    "ep": 479,
+    "chapters": "1168-1170",
+    "title": "Tổ Đình lập uy"
+  },
+  {
+    "ep": 480,
+    "chapters": "1171-1173",
+    "title": "Pháp môn lĩnh ngộ thập động thiên"
+  },
+  {
+    "ep": 481,
+    "chapters": "1174-1177",
+    "title": "Đêm mưa gió ngồi đọc sách"
+  },
+  {
+    "ep": 482,
+    "chapters": "1178-1180",
+    "title": "Một thùng tận diệt yêu phân"
+  },
+  {
+    "ep": 483,
+    "chapters": "1181-1184",
+    "title": "Yêu tộc Đại Đế Kim Bất Di"
+  },
+  {
+    "ep": 484,
+    "chapters": "1185-1188",
+    "title": "Cánh tay quặt ra ngoài"
+  },
+  {
+    "ep": 485,
+    "chapters": "1189-1191",
+    "title": "Huynh đệ"
+  },
+  {
+    "ep": 486,
+    "chapters": "1192-1194",
+    "title": "Thúy Nham Thạch Khắc"
+  },
+  {
+    "ep": 487,
+    "chapters": "1195-1197",
+    "title": "Người ngoài rìa Tiên giới"
+  },
+  {
+    "ep": 488,
+    "chapters": "1198-1200",
+    "title": "Thần Toán Tử Điền Sửu Sửu"
+  },
+  {
+    "ep": 489,
+    "chapters": "1201-1203",
+    "title": "Như Ý Đại La"
+  },
+  {
+    "ep": 490,
+    "chapters": "1204-1207",
+    "title": "Phò mã Tiên Đình"
+  },
+  {
+    "ep": 491,
+    "chapters": "1208-1210",
+    "title": "Đại nhân vật giáng lâm"
+  },
+  {
+    "ep": 492,
+    "chapters": "1211-1213",
+    "title": "Con trai ngoan của Hứa Ứng"
+  },
+  {
+    "ep": 493,
+    "chapters": "1214-1217",
+    "title": "Tan thành tro bụi"
+  },
+  {
+    "ep": 494,
+    "chapters": "1218-1220",
+    "title": "Ta không phải hắn, ta tâm địa thâm độc"
+  },
+  {
+    "ep": 495,
+    "chapters": "1221-1224",
+    "title": "Đuổi tận giết tuyệt"
+  },
+  {
+    "ep": 496,
+    "chapters": "1225-1227",
+    "title": "Thái Nhất biến mất"
+  },
+  {
+    "ep": 497,
+    "chapters": "1228-1230",
+    "title": "Ai Đế"
+  },
+  {
+    "ep": 498,
+    "chapters": "1231-1233",
+    "title": "Thái Nhất biến mất"
+  },
+  {
+    "ep": 499,
+    "chapters": "1234-1237",
+    "title": "Hứa Ứng, còn không hiện hình?"
+  },
+  {
+    "ep": 500,
+    "chapters": "1238-1240",
+    "title": "Theo gió chui vào, lẳng lặng trộm mộ"
+  },
+  {
+    "ep": 501,
+    "chapters": "1241-1243",
+    "title": "Chí bảo của Hậu Chủ"
+  },
+  {
+    "ep": 502,
+    "chapters": "1244-1246",
+    "title": "Uy lực của chí bảo"
+  },
+  {
+    "ep": 503,
+    "chapters": "1247-1250",
+    "title": "Người họ Hứa rất đáng tin cậy"
+  },
+  {
+    "ep": 504,
+    "chapters": "1251-1253",
+    "title": "Thiên liệt"
+  },
+  {
+    "ep": 505,
+    "chapters": "1254-1256",
+    "title": "Đạo Tổ chi tranh"
+  },
+  {
+    "ep": 506,
+    "chapters": "1257-1259",
+    "title": "Đều là giả!"
+  },
+  {
+    "ep": 507,
+    "chapters": "1260-1262",
+    "title": "Hoàng Đình ngộ đạo"
+  },
+  {
+    "ep": 508,
+    "chapters": "1263-1265",
+    "title": "Người sáng tạo lục bí"
+  },
+  {
+    "ep": 509,
+    "chapters": "1266-1268",
+    "title": "Thái Nhất Thần Kiều"
+  },
+  {
+    "ep": 510,
+    "chapters": "1269-1271",
+    "title": "Thần toán xuất thủ"
+  },
+  {
+    "ep": 511,
+    "chapters": "1272-1274",
+    "title": "Đông Vương"
+  },
+  {
+    "ep": 512,
+    "chapters": "1275-1277",
+    "title": "Món nợ trong lịch sử"
+  },
+  {
+    "ep": 513,
+    "chapters": "1278-1281",
+    "title": "Ngọc Hư Đạo Chủ"
+  },
+  {
+    "ep": 514,
+    "chapters": "1282-1284",
+    "title": "Tham kiến Hứa Thiên Tôn"
+  },
+  {
+    "ep": 515,
+    "chapters": "1285-1288",
+    "title": "Cha nối nghiệp con"
+  },
+  {
+    "ep": 516,
+    "chapters": "1289-1291",
+    "title": "Ngũ Trang quan"
+  },
+  {
+    "ep": 517,
+    "chapters": "1292-1295",
+    "title": "Cách phản tặc trả nợ"
+  },
+  {
+    "ep": 518,
+    "chapters": "1296-1299",
+    "title": "Thanh Phong, Minh Nguyệt"
+  },
+  {
+    "ep": 519,
+    "chapters": "1300-1303",
+    "title": "Sư huynh cứu ta"
+  },
+  {
+    "ep": 520,
+    "chapters": "1304-1306",
+    "title": "Đạo khóc"
+  },
+  {
+    "ep": 521,
+    "chapters": "1307-1309",
+    "title": "Mắt có khô hay không"
+  },
+  {
+    "ep": 522,
+    "chapters": "1310-1313",
+    "title": "Kẻ địch diệt, thiên địa sinh"
+  },
+  {
+    "ep": 523,
+    "chapters": "1314-1316",
+    "title": "Lão Lục"
+  },
+  {
+    "ep": 524,
+    "chapters": "1317-1319",
+    "title": "Giết tới người cuối cùng"
+  },
+  {
+    "ep": 525,
+    "chapters": "1320-1323",
+    "title": "Con trai ngốc của Lão Lục"
+  },
+  {
+    "ep": 526,
+    "chapters": "1324-1326",
+    "title": "Thiên Quân nhân tâm"
+  },
+  {
+    "ep": 527,
+    "chapters": "1327-1330",
+    "title": "Minh Nguyệt túy Thanh Phong"
+  },
+  {
+    "ep": 528,
+    "chapters": "1331-1333",
+    "title": "Quá Khứ Vị Lai Trụ Quang Kinh"
+  },
+  {
+    "ep": 529,
+    "chapters": "1334-1336",
+    "title": "Thủ đoạn Chí Tôn"
+  },
+  {
+    "ep": 530,
+    "chapters": "1338-1340",
+    "title": "Bàn tính thành tinh"
+  },
+  {
+    "ep": 531,
+    "chapters": "1341-1343",
+    "title": "Có người áo trắng bên bờ sông"
+  },
+  {
+    "ep": 532,
+    "chapters": "1344-1347",
+    "title": "Mặc ta nắn bóp"
+  },
+  {
+    "ep": 533,
+    "chapters": "1348-1350",
+    "title": "Đại bá của Nhị Cẩu"
+  },
+  {
+    "ep": 534,
+    "chapters": "1351-1354",
+    "title": "Trên cửu trọng thiên"
+  },
+  {
+    "ep": 535,
+    "chapters": "1355-1357",
+    "title": "Mộng hồi Nhị Lang miếu"
+  },
+  {
+    "ep": 536,
+    "chapters": "1358-1361",
+    "title": "Vô Lậu Kim Thân, Đấu Chiến Thắng Pháp"
+  },
+  {
+    "ep": 537,
+    "chapters": "1362-1364",
+    "title": "Thước báu tặng anh hùng"
+  },
+  {
+    "ep": 538,
+    "chapters": "1365-1368",
+    "title": "Chí Tôn? Ngươi cũng xứng"
+  },
+  {
+    "ep": 539,
+    "chapters": "1369-1371",
+    "title": "Tất Trúng Nhất Xích"
+  },
+  {
+    "ep": 540,
+    "chapters": "1372-1375",
+    "title": "Chúng bạn xa lánh"
+  },
+  {
+    "ep": 541,
+    "chapters": "1376-1378",
+    "title": "Lại đánh ta một lần"
+  },
+  {
+    "ep": 542,
+    "chapters": "1379-1382",
+    "title": "Con khỉ thứ hai"
+  },
+  {
+    "ep": 543,
+    "chapters": "1383-1386",
+    "title": "Long Đình hiện thế"
+  },
+  {
+    "ep": 544,
+    "chapters": "1387-1389",
+    "title": "Thành thục trầm ổn"
+  },
+  {
+    "ep": 545,
+    "chapters": "1390-1393",
+    "title": "Nguyên Thú ngũ quân tử"
+  },
+  {
+    "ep": 546,
+    "chapters": "1394-1396",
+    "title": "Vua rau hẹ"
+  },
+  {
+    "ep": 547,
+    "chapters": "1397-1400",
+    "title": "Hứa Ứng hắc hóa"
+  },
+  {
+    "ep": 548,
+    "chapters": "1401-1403",
+    "title": "Triệu hoán của Viễn Tổ"
+  },
+  {
+    "ep": 549,
+    "chapters": "1404-1407",
+    "title": "Đoạt xá hoàn mỹ"
+  },
+  {
+    "ep": 550,
+    "chapters": "1408-1410",
+    "title": "Tam kiệt đoạt bảo"
+  },
+  {
+    "ep": 551,
+    "chapters": "1411-1413",
+    "title": "Toàn viên ác nhân"
+  },
+  {
+    "ep": 552,
+    "chapters": "1414-1417",
+    "title": "Hiến tế Hứa Ứng"
+  },
+  {
+    "ep": 553,
+    "chapters": "1418-1420",
+    "title": "Thân thể chí tôn quyết đấu với nguyên thần chí tôn"
+  },
+  {
+    "ep": 554,
+    "chapters": "1421-1423",
+    "title": "Viễn tổ đoạt xá"
+  },
+  {
+    "ep": 555,
+    "chapters": "1424-1427",
+    "title": "Thái cổ đệ nhất nguyên thần"
+  },
+  {
+    "ep": 556,
+    "chapters": "1428-1431",
+    "title": "Cái chết của Viễn Tổ"
+  },
+  {
+    "ep": 557,
+    "chapters": "1432-1434",
+    "title": "Đầu sỏ trên Cửu Thiên"
+  },
+  {
+    "ep": 558,
+    "chapters": "1435-1438",
+    "title": "Lão đại chuông rồng"
+  },
+  {
+    "ep": 559,
+    "chapters": "1439-1442",
+    "title": "Tâm tư điêu dân"
+  },
+  {
+    "ep": 560,
+    "chapters": "1443-1445",
+    "title": "Nhất tôn vẫn lạc, vạn tiên phi thăng"
+  },
+  {
+    "ep": 561,
+    "chapters": "1446-1449",
+    "title": "Ta không sai!"
+  },
+  {
+    "ep": 562,
+    "chapters": "1450-1452",
+    "title": "Cái chết của Thiên Tôn"
+  },
+  {
+    "ep": 563,
+    "chapters": "1453-1455",
+    "title": "Phụ tử song hùng"
+  },
+  {
+    "ep": 564,
+    "chapters": "1456-1459",
+    "title": "Cửu Thiên ép thoái vị, uy áp đương thời"
+  },
+  {
+    "ep": 565,
+    "chapters": "1460-1463",
+    "title": "Khỏe như cỏ dại"
+  },
+  {
+    "ep": 566,
+    "chapters": "1464-1466",
+    "title": "Làm nhiều việc ác"
+  },
+  {
+    "ep": 567,
+    "chapters": "1467-1470",
+    "title": "Thiên đạo Nhân Gian"
+  },
+  {
+    "ep": 568,
+    "chapters": "1471-1473",
+    "title": "Đạo Thể sơ thành, Đạo Thể bị hủy"
+  },
+  {
+    "ep": 569,
+    "chapters": "1474-1477",
+    "title": "Thập Phế Thiên Quân"
+  },
+  {
+    "ep": 570,
+    "chapters": "1478-1480",
+    "title": "Người đồng đạo"
+  },
+  {
+    "ep": 571,
+    "chapters": "1481-1484",
+    "title": "Nhân Gian giới đại khủng bố"
+  },
+  {
+    "ep": 572,
+    "chapters": "1485-1488",
+    "title": "Thúy Nham tới, trời cũng sập"
+  },
+  {
+    "ep": 573,
+    "chapters": "1489-1492",
+    "title": "Tự có chừng mực"
+  },
+  {
+    "ep": 574,
+    "chapters": "1493-1496",
+    "title": "Đánh thành một đoàn"
+  },
+  {
+    "ep": 575,
+    "chapters": "1497-1500",
+    "title": "Cường giả tiền sử"
+  },
+  {
+    "ep": 576,
+    "chapters": "1501-1504",
+    "title": "Đánh không lại thì gia nhập"
+  },
+  {
+    "ep": 577,
+    "chapters": "1505-1508",
+    "title": "Đỉnh phong Chí Tôn"
+  },
+  {
+    "ep": 578,
+    "chapters": "1509-1511",
+    "title": "Cầm giữ không được"
+  },
+  {
+    "ep": 579,
+    "chapters": "1512-1514",
+    "title": "Sinh tồn giống Táng"
+  },
+  {
+    "ep": 580,
+    "chapters": "1515-1517",
+    "title": "Ta là tông sư, khai tông lập phái"
+  },
+  {
+    "ep": 581,
+    "chapters": "1518-1520",
+    "title": "Đạo môn hộ pháp, quét ngang nhân gian"
+  },
+  {
+    "ep": 582,
+    "chapters": "1521-1524",
+    "title": "Thanh Huyền phải chết"
+  },
+  {
+    "ep": 583,
+    "chapters": "1525-1528",
+    "title": "Hắc Ám Thiên đạo"
+  },
+  {
+    "ep": 584,
+    "chapters": "1529-1532",
+    "title": "Đừng có phi thăng"
+  },
+  {
+    "ep": 585,
+    "chapters": "1533-1536",
+    "title": "Nhạc dạo loạn thế"
+  },
+  {
+    "ep": 586,
+    "chapters": "1537-1540",
+    "title": "Cạm bẫy Vị Ương luân hồi"
+  },
+  {
+    "ep": 587,
+    "chapters": "1541-1544",
+    "title": "Không ai may mắn còn sống"
+  },
+  {
+    "ep": 588,
+    "chapters": "1545-1548",
+    "title": "Đế Quân"
+  },
+  {
+    "ep": 589,
+    "chapters": "1549-1551",
+    "title": "Luân hồi thâm xử"
+  },
+  {
+    "ep": 590,
+    "chapters": "1552-1554",
+    "title": "Tế phẩm tiếp theo"
+  },
+  {
+    "ep": 591,
+    "chapters": "1555-1557",
+    "title": "Tế phẩm"
+  },
+  {
+    "ep": 592,
+    "chapters": "1558-1561",
+    "title": "Khoác hoàng bào"
+  },
+  {
+    "ep": 593,
+    "chapters": "1562-1565",
+    "title": "Hứa Tĩnh cha ta có tư chất Tiên Đế"
+  },
+  {
+    "ep": 594,
+    "chapters": "1566-1569",
+    "title": "Ta sẽ giúp ngươi tu hành"
+  },
+  {
+    "ep": 595,
+    "chapters": "1570-1573",
+    "title": "Bỏ ác theo thiện"
+  },
+  {
+    "ep": 596,
+    "chapters": "1574-1576",
+    "title": "Khách từ Bỉ Ngạn đến thăm trong động uyên"
+  },
+  {
+    "ep": 597,
+    "chapters": "1577-1580",
+    "title": "Phế vật Thanh Huyền"
+  },
+  {
+    "ep": 598,
+    "chapters": "1581-1584",
+    "title": "Bơi trong hố phân"
+  },
+  {
+    "ep": 599,
+    "chapters": "1585-1587",
+    "title": "Bộ xà giả thuyết"
+  },
+  {
+    "ep": 600,
+    "chapters": "1588-1591",
+    "title": "Thanh tràng"
+  },
+  {
+    "ep": 601,
+    "chapters": "1592-1594",
+    "title": "Đánh chết Đế Quân!"
+  },
+  {
+    "ep": 602,
+    "chapters": "1595-1598",
+    "title": "Huyền Thiên Đô, tru"
+  },
+  {
+    "ep": 603,
+    "chapters": "1599-1602",
+    "title": "Nhân gian Thiên đạo, khôi phục"
+  },
+  {
+    "ep": 604,
+    "chapters": "1603-1606",
+    "title": "Lão Hứa gia trung thần nghĩa sĩ"
+  },
+  {
+    "ep": 605,
+    "chapters": "1607-1609",
+    "title": "Rau hẹ lớn rồi, chuẩn bị thu hoạch"
+  },
+  {
+    "ep": 606,
+    "chapters": "1610-1613",
+    "title": "Thánh Nhân không chết, đại đạo không ngừng"
+  },
+  {
+    "ep": 607,
+    "chapters": "1614-1616",
+    "title": "Đệ cửu cảnh, đạo chi cực"
+  },
+  {
+    "ep": 608,
+    "chapters": "1618-1618",
+    "title": "Đệ cửu cảnh, đạo chi cực"
+  },
+  {
+    "ep": 609,
+    "chapters": "1619-1621",
+    "title": "Chân tướng đạo khóc"
+  },
+  {
+    "ep": 610,
+    "chapters": "1622-1624",
+    "title": "Đạo Tổ Tân đạo"
+  },
+  {
+    "ep": 611,
+    "chapters": "1625-1627",
+    "title": "Cảnh giới chân tướng"
+  },
+  {
+    "ep": 612,
+    "chapters": "1628-1629",
+    "title": "Tân đạo thập tứ cảnh"
+  },
+  {
+    "ep": 613,
+    "chapters": "1631-1631",
+    "title": "Tân đạo thập tứ cảnh"
+  },
+  {
+    "ep": 614,
+    "chapters": "1632-1633",
+    "title": "Đạo cảnh thứ mười một"
+  },
+  {
+    "ep": 615,
+    "chapters": "1634-1637",
+    "title": "Ai dám động tới rau của ta?"
+  },
+  {
+    "ep": 616,
+    "chapters": "1638-1640",
+    "title": "Các bằng hữu phản tặc của Hứa Ứng"
+  },
+  {
+    "ep": 617,
+    "chapters": "1641-1643",
+    "title": "Lại phi thăng lần nữa"
+  },
+  {
+    "ep": 618,
+    "chapters": "1644-1647",
+    "title": "Khối Thúy Nham thứ ba"
+  },
+  {
+    "ep": 619,
+    "chapters": "1648-1650",
+    "title": "Tạo phản ngay trước mặt"
+  },
+  {
+    "ep": 620,
+    "chapters": "1651-1654",
+    "title": "Lý luận lý luận!"
+  },
+  {
+    "ep": 621,
+    "chapters": "1655-1657",
+    "title": "Trước giờ quyết chiến"
+  },
+  {
+    "ep": 622,
+    "chapters": "1658-1660",
+    "title": "Thanh Huyền sau khi chết"
+  },
+  {
+    "ep": 623,
+    "chapters": "1661-1664",
+    "title": "Đại phản tặc"
+  },
+  {
+    "ep": 624,
+    "chapters": "1665-1668",
+    "title": "Tâm ý của Hậu Chủ"
+  },
+  {
+    "ep": 625,
+    "chapters": "1669-1671",
+    "title": "Thanh Huyền truyền thụ"
+  },
+  {
+    "ep": 626,
+    "chapters": "1672-1675",
+    "title": "Nhánh của Thanh Huyền, chiến lực chí cường"
+  },
+  {
+    "ep": 627,
+    "chapters": "1676-1679",
+    "title": "Phản kích"
+  },
+  {
+    "ep": 628,
+    "chapters": "1680-1683",
+    "title": "Mắt lộ ra hung quang!"
+  },
+  {
+    "ep": 629,
+    "chapters": "1684-1687",
+    "title": "Người thu hoạch rau hẹ mạnh nhất"
+  },
+  {
+    "ep": 630,
+    "chapters": "1688-1690",
+    "title": "Mưu trí vô song, không địch lại mệnh số"
+  },
+  {
+    "ep": 631,
+    "chapters": "1691-1694",
+    "title": "Hồng Mông tử khí, công đức gia thân"
+  },
+  {
+    "ep": 632,
+    "chapters": "1695-1697",
+    "title": "Ở thời gian tốt đẹp nhất, ta gặp được phiên bản tốt nhất của ngươi"
+  },
+  {
+    "ep": 633,
+    "chapters": "1698-1701",
+    "title": "Cái chết của Hứa Ứng"
+  },
+  {
+    "ep": 634,
+    "chapters": "1702-1704",
+    "title": "Võ Đạo có thể thông thần"
+  },
+  {
+    "ep": 635,
+    "chapters": "1705-1708",
+    "title": "Thần lực mênh mông, hỏi rằng hứa nguyện khi nào ứng nghiệm?"
+  },
+  {
+    "ep": 636,
+    "chapters": "1709-1711",
+    "title": "Độ Thế Kim Thuyền"
+  },
+  {
+    "ep": 637,
+    "chapters": "1712-1715",
+    "title": "Dị nhân Táng hóa"
+  },
+  {
+    "ep": 638,
+    "chapters": "1716-1719",
+    "title": "Táng hóa vô địch"
+  },
+  {
+    "ep": 639,
+    "chapters": "1720-1723",
+    "title": "Chạm vào người, chạm vào tàn huyết"
+  },
+  {
+    "ep": 640,
+    "chapters": "1724-1726",
+    "title": "Tên phế vật thứ tư trên thuyền"
+  },
+  {
+    "ep": 641,
+    "chapters": "1727-1730",
+    "title": "Ai dám tranh phong?"
+  },
+  {
+    "ep": 642,
+    "chapters": "1731-1733",
+    "title": "Cho bọn họ một chút rung động của nhân gian"
+  },
+  {
+    "ep": 643,
+    "chapters": "1734-1737",
+    "title": "Nghiền ép bạo lực"
+  },
+  {
+    "ep": 644,
+    "chapters": "1738-1740",
+    "title": "Kỳ hạn một năm"
+  },
+  {
+    "ep": 645,
+    "chapters": "1741-1744",
+    "title": "Yếu đuối vốn là tội"
+  },
+  {
+    "ep": 646,
+    "chapters": "1745-1747",
+    "title": "Uy thế của Thánh Tôn, đủ để cái thế"
+  },
+  {
+    "ep": 647,
+    "chapters": "1748-1751",
+    "title": "Kim thuyền phi thăng"
+  },
+  {
+    "ep": 648,
+    "chapters": "1752-1754",
+    "title": "Phi thăng Thiên Tiên giới"
+  },
+  {
+    "ep": 649,
+    "chapters": "1755-1758",
+    "title": "Thiên Tiên giới nghi ngờ"
+  },
+  {
+    "ep": 650,
+    "chapters": "1759-1761",
+    "title": "Lấy Táng thay rồng"
+  },
+  {
+    "ep": 651,
+    "chapters": "1762-1765",
+    "title": "Hoành tảo vô địch"
+  },
+  {
+    "ep": 652,
+    "chapters": "1766-1768",
+    "title": "Đánh vỡ gian ngoan"
+  },
+  {
+    "ep": 653,
+    "chapters": "1769-1772",
+    "title": "Tạo thế chân vạc (Dương gian)"
+  },
+  {
+    "ep": 654,
+    "chapters": "1773-1775",
+    "title": "Vượt qua sáu mươi vạn năm thời không"
+  },
+  {
+    "ep": 655,
+    "chapters": "1776-1779",
+    "title": "Nhân tộc Ngũ Đế"
+  },
+  {
+    "ep": 656,
+    "chapters": "1780-1782",
+    "title": "Trận chiến đầu tiên ngoài hư không"
+  },
+  {
+    "ep": 657,
+    "chapters": "1783-1786",
+    "title": "Người hộ đạo"
+  },
+  {
+    "ep": 658,
+    "chapters": "1787-1789",
+    "title": "Chỉ xuyên đạo quả, quét ngang Diệu Cảnh"
+  },
+  {
+    "ep": 659,
+    "chapters": "1790-1793",
+    "title": "Sư hiền đồ cung"
+  },
+  {
+    "ep": 660,
+    "chapters": "1794-1796",
+    "title": "Thập Phế tập kích"
+  },
+  {
+    "ep": 661,
+    "chapters": "1797-1800",
+    "title": "Chí kim tư Thanh Huyền"
+  },
+  {
+    "ep": 662,
+    "chapters": "1801-1803",
+    "title": "Võ Cực Chứng Đạo"
+  },
+  {
+    "ep": 663,
+    "chapters": "1804-1807",
+    "title": "Tử Vi chứng đạo"
+  },
+  {
+    "ep": 664,
+    "chapters": "1808-1810",
+    "title": "Thỉ độc chi tình"
+  },
+  {
+    "ep": 665,
+    "chapters": "1811-1814",
+    "title": "Kiếm của ta, tới đây!"
+  },
+  {
+    "ep": 666,
+    "chapters": "1815-1817",
+    "title": "Kiếm gia"
+  },
+  {
+    "ep": 667,
+    "chapters": "1818-1821",
+    "title": "A Phúc lai phúc"
+  },
+  {
+    "ep": 668,
+    "chapters": "1822-1824",
+    "title": "Trong lồng ngực có hào khí chưa tiêu, sẽ lại hét vang rồi trỗi dậy"
+  },
+  {
+    "ep": 669,
+    "chapters": "1825-1828",
+    "title": "Đế Phế Thanh Huyền"
+  },
+  {
+    "ep": 670,
+    "chapters": "1829-1831",
+    "title": "Truyền thừa"
+  },
+  {
+    "ep": 671,
+    "chapters": "1832-1835",
+    "title": "Cái chết của Tạo Hóa"
+  },
+  {
+    "ep": 672,
+    "chapters": "1836-1838",
+    "title": "Đồng bọn xa lánh"
+  },
+  {
+    "ep": 673,
+    "chapters": "1839-1842",
+    "title": "Thu hoạch Tiên Đế"
+  },
+  {
+    "ep": 674,
+    "chapters": "1843-1845",
+    "title": "Tiên Đế cùng đường mạt lộ"
+  },
+  {
+    "ep": 675,
+    "chapters": "1846-1849",
+    "title": "Kết thúc của Tiên Đế, khởi đầu của Sơn Minh"
+  },
+  {
+    "ep": 676,
+    "chapters": "1850-1852",
+    "title": "Bất Hủ huyền công"
+  },
+  {
+    "ep": 677,
+    "chapters": "1853-1856",
+    "title": "Bất Hủ Bát Pháp"
+  },
+  {
+    "ep": 678,
+    "chapters": "1857-1860",
+    "title": "Táng hóa"
+  },
+  {
+    "ep": 679,
+    "chapters": "1861-1864",
+    "title": "Trở về từ Bỉ Ngạn"
+  },
+  {
+    "ep": 680,
+    "chapters": "1865-1867",
+    "title": "Hạo Thiên Đế trở về"
+  },
+  {
+    "ep": 681,
+    "chapters": "1868-1871",
+    "title": "Mời Quân chịu chết"
+  },
+  {
+    "ep": 682,
+    "chapters": "1872-1874",
+    "title": "Thái cổ đệ cửu cảnh"
+  },
+  {
+    "ep": 683,
+    "chapters": "1875-1878",
+    "title": "Phản công, đoạt Thúy Nham"
+  },
+  {
+    "ep": 684,
+    "chapters": "1879-1881",
+    "title": "Ta, man di đấy"
+  },
+  {
+    "ep": 685,
+    "chapters": "1882-1885",
+    "title": "Các ngươi chỉ có chút năng lực ấy thôi à?"
+  },
+  {
+    "ep": 686,
+    "chapters": "1886-1888",
+    "title": "Đến đánh ta đi!"
+  },
+  {
+    "ep": 687,
+    "chapters": "1889-1892",
+    "title": "Long huyết sôi trào"
+  },
+  {
+    "ep": 688,
+    "chapters": "1893-1896",
+    "title": "Thiên đạo long tộc thức tỉnh"
+  },
+  {
+    "ep": 689,
+    "chapters": "1897-1900",
+    "title": "Nghi ngờ là Bất Hủ"
+  },
+  {
+    "ep": 690,
+    "chapters": "1901-1903",
+    "title": "Bất Hủ Chân Vương"
+  },
+  {
+    "ep": 691,
+    "chapters": "1904-1907",
+    "title": "Thăm tù"
+  },
+  {
+    "ep": 692,
+    "chapters": "1908-1910",
+    "title": "Nguyên Dục không được; Hứa Ứng được"
+  },
+  {
+    "ep": 693,
+    "chapters": "1911-1914",
+    "title": "Ngầm lưu động, đạo thành tuyết"
+  },
+  {
+    "ep": 694,
+    "chapters": "1915-1917",
+    "title": "Nghịch phản tiên thiên"
+  },
+  {
+    "ep": 695,
+    "chapters": "1918-1921",
+    "title": "Tạo phản từ nhỏ"
+  },
+  {
+    "ep": 696,
+    "chapters": "1922-1924",
+    "title": "Đưa tang cho Thái thượng hoàng"
+  },
+  {
+    "ep": 697,
+    "chapters": "1925-1928",
+    "title": "Tiểu man di Thánh Tôn"
+  },
+  {
+    "ep": 698,
+    "chapters": "1929-1931",
+    "title": "Mê hoặc trong chăn"
+  },
+  {
+    "ep": 699,
+    "chapters": "1932-1935",
+    "title": "Vô Lậu Kim Thân, đại náo Thiên cung"
+  },
+  {
+    "ep": 700,
+    "chapters": "1936-1938",
+    "title": "Người tới là ai? Là Hứa Đạo Tổ!"
+  },
+  {
+    "ep": 701,
+    "chapters": "1939-1942",
+    "title": "Phụ tử song đấu"
+  },
+  {
+    "ep": 702,
+    "chapters": "1943-1945",
+    "title": "Chiến lực ngập trời"
+  },
+  {
+    "ep": 703,
+    "chapters": "1946-1949",
+    "title": "Phá hủy triệt để"
+  },
+  {
+    "ep": 704,
+    "chapters": "1950-1952",
+    "title": "Bỉ Ngạn Bất Hủ hàng lâm"
+  },
+  {
+    "ep": 705,
+    "chapters": "1953-1956",
+    "title": "Chứng đạo"
+  },
+  {
+    "ep": 706,
+    "chapters": "1957-1959",
+    "title": "Ẩn Nguyên Tử và Lục dị nhân"
+  },
+  {
+    "ep": 707,
+    "chapters": "1960-1963",
+    "title": "Vây quét Lục dị nhân"
+  },
+  {
+    "ep": 708,
+    "chapters": "1964-1966",
+    "title": "Từng nghe đến Tru Tiên kiếm chưa?"
+  },
+  {
+    "ep": 709,
+    "chapters": "1967-1970",
+    "title": "Triệu hoán uyên hải"
+  },
+  {
+    "ep": 710,
+    "chapters": "1971-1973",
+    "title": "Trảm Chân Vương, phá cục!"
+  },
+  {
+    "ep": 711,
+    "chapters": "1974-1977",
+    "title": "Thu hoạch Thiên Tiên giới"
+  },
+  {
+    "ep": 712,
+    "chapters": "1978-1980",
+    "title": "Ta không đáng nhắc tới"
+  },
+  {
+    "ep": 713,
+    "chapters": "1981-1984",
+    "title": "Đại đạo thập trọng đại đạo"
+  },
+  {
+    "ep": 714,
+    "chapters": "1985-1987",
+    "title": "Phản tặc xưng đế"
+  },
+  {
+    "ep": 715,
+    "chapters": "1988-1991",
+    "title": "Uyên Hải, động uyên thập trọng"
+  },
+  {
+    "ep": 716,
+    "chapters": "1992-1994",
+    "title": "Văn minh tiền sử"
+  },
+  {
+    "ep": 717,
+    "chapters": "1995-1998",
+    "title": "Hồng nguyên sơ khai, tam giới hiển hiện"
+  },
+  {
+    "ep": 718,
+    "chapters": "1999-2001",
+    "title": "Hồng Nguyên chi khí"
+  },
+  {
+    "ep": 719,
+    "chapters": "2002-2005",
+    "title": "Tru Tiên kiếm trận"
+  },
+  {
+    "ep": 720,
+    "chapters": "2006-2008",
+    "title": "Cự nguyên đạo lực"
+  },
+  {
+    "ep": 721,
+    "chapters": "2009-2012",
+    "title": "Tam giới Hồng Nguyên"
+  },
+  {
+    "ep": 722,
+    "chapters": "2013-2015",
+    "title": "Đưa kiếm của ta đến đây"
+  },
+  {
+    "ep": 723,
+    "chapters": "2016-2019",
+    "title": "Miệng cọp gan thỏ"
+  },
+  {
+    "ep": 724,
+    "chapters": "2020-2022",
+    "title": "Chân Vương vẫn lạc"
+  },
+  {
+    "ep": 725,
+    "chapters": "2023-2026",
+    "title": "Dị đạo nhập nhân gian"
+  },
+  {
+    "ep": 726,
+    "chapters": "2027-2029",
+    "title": "Miệng không có râu, làm việc không chắc chắn"
+  },
+  {
+    "ep": 727,
+    "chapters": "2030-2033",
+    "title": "Ngươi lừa ta gạt"
+  },
+  {
+    "ep": 728,
+    "chapters": "2034-2036",
+    "title": "Hỗn Độn thệ ước, Bất Diệt chân kinh"
+  },
+  {
+    "ep": 729,
+    "chapters": "2037-2040",
+    "title": "Gặp lại người đó"
+  },
+  {
+    "ep": 730,
+    "chapters": "2041-2043",
+    "title": "Đại Đạo Chủ tới chơi"
+  },
+  {
+    "ep": 731,
+    "chapters": "2044-2047",
+    "title": "Tiếng chuông trong Hỗn Độn hải"
+  },
+  {
+    "ep": 732,
+    "chapters": "2048-2050",
+    "title": "Đoạt đồ ăn trước miệng hổ"
+  },
+  {
+    "ep": 733,
+    "chapters": "2051-2054",
+    "title": "Lại gặp Ngộ Không"
+  },
+  {
+    "ep": 734,
+    "chapters": "2055-2057",
+    "title": "Dấu ấn bất diệt"
+  },
+  {
+    "ep": 735,
+    "chapters": "2058-2061",
+    "title": "Có thể xưng là tuyệt thế"
+  },
+  {
+    "ep": 736,
+    "chapters": "2062-2064",
+    "title": "Hỗn Độn linh liên"
+  },
+  {
+    "ep": 737,
+    "chapters": "2065-2067",
+    "title": "Mặt đen tâm thiện"
+  },
+  {
+    "ep": 738,
+    "chapters": "2068-2071",
+    "title": "Thần thông vòm trời"
+  },
+  {
+    "ep": 739,
+    "chapters": "2072-2074",
+    "title": "Người tới từ cố hương"
+  },
+  {
+    "ep": 740,
+    "chapters": "2075-2078",
+    "title": "Trung nghĩa can đảm"
+  },
+  {
+    "ep": 741,
+    "chapters": "2079-2081",
+    "title": "Đại đạo tăng giảm"
+  },
+  {
+    "ep": 742,
+    "chapters": "2082-2084",
+    "title": "Đại đạo thức tỉnh"
+  },
+  {
+    "ep": 743,
+    "chapters": "2085-2088",
+    "title": "Tạ ơn Thiên Cảnh"
+  },
+  {
+    "ep": 744,
+    "chapters": "2089-2091",
+    "title": "Lửa giận dâng lên từ trong lòng"
+  },
+  {
+    "ep": 745,
+    "chapters": "2092-2095",
+    "title": "Tức chết người"
+  },
+  {
+    "ep": 746,
+    "chapters": "2096-2098",
+    "title": "Phúc báo: thời cơ xoay chuyển"
+  },
+  {
+    "ep": 747,
+    "chapters": "2099-2101",
+    "title": "Đại Đạo Quân quyết đấu"
+  },
+  {
+    "ep": 748,
+    "chapters": "2102-2105",
+    "title": "Trở thành Đại Đạo Chủ của bản thân"
+  },
+  {
+    "ep": 749,
+    "chapters": "2106-2108",
+    "title": "Chuyện xưa về Hạo Thiên Đế"
+  },
+  {
+    "ep": 750,
+    "chapters": "2109-2112",
+    "title": "Huyền Hoàng Đạo Chủ"
+  },
+  {
+    "ep": 751,
+    "chapters": "2113-2115",
+    "title": "Huyền Hoàng Đạo Giới quyết"
+  },
+  {
+    "ep": 752,
+    "chapters": "2116-2118",
+    "title": "Nhân quả xóa bỏ"
+  },
+  {
+    "ep": 753,
+    "chapters": "2119-2122",
+    "title": "Giới thiệu vài loạn đảng"
+  },
+  {
+    "ep": 754,
+    "chapters": "2123-2125",
+    "title": "Lãng quên, chính là phản bội!"
+  },
+  {
+    "ep": 755,
+    "chapters": "2126-2128",
+    "title": "Anh hùng gặp gỡ anh hùng"
+  },
+  {
+    "ep": 756,
+    "chapters": "2129-2132",
+    "title": "Săn giết Thái Nhất"
+  },
+  {
+    "ep": 757,
+    "chapters": "2133-2135",
+    "title": "Uy chấn thiên hạ!"
+  },
+  {
+    "ep": 758,
+    "chapters": "2136-2138",
+    "title": "Thái Nhất đại đạo!"
+  },
+  {
+    "ep": 759,
+    "chapters": "2139-2142",
+    "title": "Thông đồng làm bậy"
+  },
+  {
+    "ep": 760,
+    "chapters": "2143-2145",
+    "title": "Phát hiện vũ trụ mới"
+  },
+  {
+    "ep": 761,
+    "chapters": "2146-2148",
+    "title": "Đạo khóc ở vũ trụ mới"
+  },
+  {
+    "ep": 762,
+    "chapters": "2149-2152",
+    "title": "Hứa lão thần tiên!"
+  },
+  {
+    "ep": 763,
+    "chapters": "2153-2155",
+    "title": "Nhân Quả càng lớn"
+  },
+  {
+    "ep": 764,
+    "chapters": "2156-2158",
+    "title": "Gánh không nổi"
+  },
+  {
+    "ep": 765,
+    "chapters": "2159-2162",
+    "title": "Cáo mượn oai hùm hùm!"
+  },
+  {
+    "ep": 766,
+    "chapters": "2163-2165",
+    "title": "Người phi thăng, chết!"
+  },
+  {
+    "ep": 767,
+    "chapters": "2166-2168",
+    "title": "Tả Liễn Đạo Chủ"
+  },
+  {
+    "ep": 768,
+    "chapters": "2169-2172",
+    "title": "Cơ duyên đại đạo"
+  },
+  {
+    "ep": 769,
+    "chapters": "2173-2175",
+    "title": "Trở về quê cũ"
+  },
+  {
+    "ep": 770,
+    "chapters": "2176-2179",
+    "title": "Tự cao tự đại"
+  },
+  {
+    "ep": 771,
+    "chapters": "2180-2182",
+    "title": "Tổ Thần quật khởi"
+  },
+  {
+    "ep": 772,
+    "chapters": "2183-2185",
+    "title": "Thông Thiên"
+  },
+  {
+    "ep": 773,
+    "chapters": "2186-2189",
+    "title": "Sát Phạt hiến tế"
+  },
+  {
+    "ep": 774,
+    "chapters": "2190-2192",
+    "title": "Muôn vàn đại đạo, Sát Phạt đệ nhất!"
+  },
+  {
+    "ep": 775,
+    "chapters": "2193-2195",
+    "title": "Thông Thiên đạo Chủ"
+  },
+  {
+    "ep": 776,
+    "chapters": "2196-2199",
+    "title": "Đệ tứ Đạo Chủ"
+  },
+  {
+    "ep": 777,
+    "chapters": "2200-2202",
+    "title": "Không cần quay đầu"
+  },
+  {
+    "ep": 778,
+    "chapters": "2203-2205",
+    "title": "Phong thái của Thái Nhất đạo môn"
+  },
+  {
+    "ep": 779,
+    "chapters": "2206-2209",
+    "title": "Người lương thiện lưu vong"
+  },
+  {
+    "ep": 780,
+    "chapters": "2210-2212",
+    "title": "Ai kỳ bất hạnh, nộ kỳ bất tranh"
+  },
+  {
+    "ep": 781,
+    "chapters": "2213-2215",
+    "title": "Bất Hủ Lưu vong"
+  },
+  {
+    "ep": 782,
+    "chapters": "2216-2219",
+    "title": "Hứa Ứng chết rồi mới là Hứa Ứng tốt nhất"
+  },
+  {
+    "ep": 783,
+    "chapters": "2220-2222",
+    "title": "Chân Vương rộng lượng"
+  },
+  {
+    "ep": 784,
+    "chapters": "2223-2225",
+    "title": "Luân Hồi đạo lực"
+  },
+  {
+    "ep": 785,
+    "chapters": "2226-2229",
+    "title": "Dưới Luân Hồi, vạn đạo trầm luân"
+  },
+  {
+    "ep": 786,
+    "chapters": "2230-2232",
+    "title": "Hình thức ban đầu của Quá Khứ Vị Lai Kinh"
+  },
+  {
+    "ep": 787,
+    "chapters": "2233-2235",
+    "title": "Tiên Thiên chí cường"
+  },
+  {
+    "ep": 788,
+    "chapters": "2236-2239",
+    "title": "Kiếp Vận sơ hiện"
+  },
+  {
+    "ep": 789,
+    "chapters": "2240-2242",
+    "title": "Thái Nhất đạo môn, cả nhà phản tặc"
+  },
+  {
+    "ep": 790,
+    "chapters": "2243-2246",
+    "title": "Kiếp Vận tập kích, Đạo Chủ thương lượng"
+  },
+  {
+    "ep": 791,
+    "chapters": "2247-2249",
+    "title": "Chứng đạo Vô Cực, chủ động nhập kiếp"
+  },
+  {
+    "ep": 792,
+    "chapters": "2250-2252",
+    "title": "Hố trời dưới đất, Tiên Thiên linh bảo!"
+  },
+  {
+    "ep": 793,
+    "chapters": "2253-2256",
+    "title": "Cùng là khách trong quan tài"
+  },
+  {
+    "ep": 794,
+    "chapters": "2257-2259",
+    "title": "Cứu vớt Kỷ Thương Đạo Chủ"
+  },
+  {
+    "ep": 795,
+    "chapters": "2260-2262",
+    "title": "Chuyển dời Kiếp Vận"
+  },
+  {
+    "ep": 796,
+    "chapters": "2263-2266",
+    "title": "Vua phá hoại"
+  },
+  {
+    "ep": 797,
+    "chapters": "2267-2269",
+    "title": "Nên rộng lượng thì rộng lượng, nên ương ngạnh thì ương ngạnh"
+  },
+  {
+    "ep": 798,
+    "chapters": "2270-2272",
+    "title": "Kiếp Vận mênh mông, Sát Phạt nổi lên"
+  },
+  {
+    "ep": 799,
+    "chapters": "2273-2276",
+    "title": "Trả lại thiên địa"
+  },
+  {
+    "ep": 800,
+    "chapters": "2277-2279",
+    "title": "Tiên Thiên Cửu Đạo, chỉ thiếu có một"
+  },
+  {
+    "ep": 801,
+    "chapters": "2280-2282",
+    "title": "Thái Nhất biết không?"
+  },
+  {
+    "ep": 802,
+    "chapters": "2283-2286",
+    "title": "Tế cờ"
+  },
+  {
+    "ep": 803,
+    "chapters": "2287-2289",
+    "title": "Chủ nhân của sát phạt, kiếm vô song"
+  },
+  {
+    "ep": 804,
+    "chapters": "2290-2292",
+    "title": "Kiếp Vận như trước"
+  },
+  {
+    "ep": 805,
+    "chapters": "2293-2295",
+    "title": "Cửu Tăng, bảo vệ tốt môn phái"
+  },
+  {
+    "ep": 806,
+    "chapters": "2296-2299",
+    "title": "Lại tới Thiên Cảnh!"
+  },
+  {
+    "ep": 807,
+    "chapters": "2300-2302",
+    "title": "Chuộc người"
+  },
+  {
+    "ep": 808,
+    "chapters": "2303-2305",
+    "title": "Bên ngoài Cửu Đạo, Hư Không từ đâu tới?"
+  },
+  {
+    "ep": 809,
+    "chapters": "2306-2309",
+    "title": "Không tranh phong cùng biến thái!"
+  },
+  {
+    "ep": 810,
+    "chapters": "2310-2312",
+    "title": "Hồng Nguyên Nghịch Chứng Đại Đạo Lục"
+  },
+  {
+    "ep": 811,
+    "chapters": "2313-2315",
+    "title": "Đạo Tịch Chân Quân"
+  },
+  {
+    "ep": 812,
+    "chapters": "2316-2319",
+    "title": "Đế giới hồi quang!"
+  },
+  {
+    "ep": 813,
+    "chapters": "2320-2322",
+    "title": "Bỉ Ngạn Đạo Minh"
+  },
+  {
+    "ep": 814,
+    "chapters": "2323-2325",
+    "title": "Hứa Đạo Tổ nhập tịch"
+  },
+  {
+    "ep": 815,
+    "chapters": "2326-2329",
+    "title": "Tam giới bại lộ, Bỉ Ngạn tập kích"
+  },
+  {
+    "ep": 816,
+    "chapters": "2330-2332",
+    "title": "Thân thể Chí Tôn, giết ngược Bất Hủ!"
+  },
+  {
+    "ep": 817,
+    "chapters": "2333-2335",
+    "title": "Ván cờ"
+  },
+  {
+    "ep": 818,
+    "chapters": "2336-2339",
+    "title": "Thu hoạch Bất Hủ"
+  },
+  {
+    "ep": 819,
+    "chapters": "2340-2342",
+    "title": "Lệnh truy sát của Đạo Chủ"
+  },
+  {
+    "ep": 820,
+    "chapters": "2343-2346",
+    "title": "Tặng một thần thông"
+  },
+  {
+    "ep": 821,
+    "chapters": "2347-2349",
+    "title": "Con đường của Thái Nhất, phục hưng Bỉ Ngạn"
+  },
+  {
+    "ep": 822,
+    "chapters": "2350-2352",
+    "title": "Có rắn ngậm đuôi"
+  },
+  {
+    "ep": 823,
+    "chapters": "2353-2356",
+    "title": "Trở lại quá khứ tạo phản"
+  },
+  {
+    "ep": 824,
+    "chapters": "2357-2359",
+    "title": "Tàn sát Quỳnh Hoa đảo"
+  },
+  {
+    "ep": 825,
+    "chapters": "2360-2362",
+    "title": "Thời không thành đạo"
+  },
+  {
+    "ep": 826,
+    "chapters": "2363-2366",
+    "title": "Thời không chằng chịt"
+  },
+  {
+    "ep": 827,
+    "chapters": "2367-2369",
+    "title": "La Đạo Chủ thật sự"
+  },
+  {
+    "ep": 828,
+    "chapters": "2370-2372",
+    "title": "Hứa đạo hữu, lên xe"
+  },
+  {
+    "ep": 829,
+    "chapters": "2373-2376",
+    "title": "Chân truyền Vô Cực"
+  },
+  {
+    "ep": 830,
+    "chapters": "2377-2379",
+    "title": "Sinh Tử đại đạo"
+  },
+  {
+    "ep": 831,
+    "chapters": "2380-2382",
+    "title": "Ngươi không chết, lòng ta khó yên"
+  },
+  {
+    "ep": 832,
+    "chapters": "2383-2386",
+    "title": "Diệt Đại Đạo Quân"
+  },
+  {
+    "ep": 833,
+    "chapters": "2387-2389",
+    "title": "Có nữ Lê Tiểu, trời sinh phản cốt"
+  },
+  {
+    "ep": 834,
+    "chapters": "2390-2392",
+    "title": "Thiên Cảnh phản công"
+  },
+  {
+    "ep": 835,
+    "chapters": "2393-2396",
+    "title": "Mời Thông Thiên tế kiếm"
+  },
+  {
+    "ep": 836,
+    "chapters": "2397-2399",
+    "title": "Một kiếm của Thông Thiên"
+  },
+  {
+    "ep": 837,
+    "chapters": "2400-2402",
+    "title": "Môn đồ"
+  },
+  {
+    "ep": 838,
+    "chapters": "2403-2406",
+    "title": "Thái Nhất đạo môn, nhất mạch tương thừa"
+  },
+  {
+    "ep": 839,
+    "chapters": "2407-2409",
+    "title": "Trong Thái Nhất, vốn đã có đủ"
+  },
+  {
+    "ep": 840,
+    "chapters": "2410-2413",
+    "title": "Thái Nhất cướp đoạt"
+  },
+  {
+    "ep": 841,
+    "chapters": "2414-2416",
+    "title": "Bên ngoài tận cùng đại đạo"
+  },
+  {
+    "ep": 842,
+    "chapters": "2417-2419",
+    "title": "Sự tồn tại của ngươi không có bất cứ ý nghĩa gì"
+  },
+  {
+    "ep": 843,
+    "chapters": "2420-2423",
+    "title": "Khiêu chiến Thái Nhất"
+  },
+  {
+    "ep": 844,
+    "chapters": "2424-2426",
+    "title": "Vực sâu Hỗn Độn, đạo môn đấu đá"
+  },
+  {
+    "ep": 845,
+    "chapters": "2427-2430",
+    "title": "Truyền thừa"
+  },
+  {
+    "ep": 846,
+    "chapters": "2431-2433",
+    "title": "Hung tính đại phát"
+  },
+  {
+    "ep": 847,
+    "chapters": "2434-2436",
+    "title": "Lão già và nghiệt đồ"
+  },
+  {
+    "ep": 848,
+    "chapters": "2437-2440",
+    "title": "Sinh vật hỗn độn"
+  },
+  {
+    "ep": 849,
+    "chapters": "2441-2443",
+    "title": "Thần thông bị phá"
+  },
+  {
+    "ep": 850,
+    "chapters": "2444-2447",
+    "title": "Người của Đạo Minh tới"
+  },
+  {
+    "ep": 851,
+    "chapters": "2448-2450",
+    "title": "La Thế Tông, nhất định phải chết!"
+  },
+  {
+    "ep": 852,
+    "chapters": "2451-2453",
+    "title": "Chuyện cũ của Bỉ Ngạn, Thái Cổ Thần Vương"
+  },
+  {
+    "ep": 853,
+    "chapters": "2454-2457",
+    "title": "Trận chiến Đạo Chủ"
+  },
+  {
+    "ep": 854,
+    "chapters": "2458-2460",
+    "title": "Thiên la địa võng vẫn lọt lưới"
+  },
+  {
+    "ep": 855,
+    "chapters": "2461-2464",
+    "title": "Kiếm phược thương long"
+  },
+  {
+    "ep": 856,
+    "chapters": "2465-2467",
+    "title": "Cửu Đạo diễn biến"
+  },
+  {
+    "ep": 857,
+    "chapters": "2468-2470",
+    "title": "Tự chém!"
+  },
+  {
+    "ep": 858,
+    "chapters": "2471-2474",
+    "title": "Có thần tập kích"
+  },
+  {
+    "ep": 859,
+    "chapters": "2475-2477",
+    "title": "Ca thán hưng vong"
+  },
+  {
+    "ep": 860,
+    "chapters": "2478-2481",
+    "title": "Cửu Đạo Tuần Chứng"
+  },
+  {
+    "ep": 861,
+    "chapters": "2482-2484",
+    "title": "Cái giá phải trả là gì?"
+  },
+  {
+    "ep": 862,
+    "chapters": "2485-2487",
+    "title": "Ủng hộ chính nghĩa"
+  },
+  {
+    "ep": 863,
+    "chapters": "2488-2491",
+    "title": "Trở lại sáu trăm năm trước"
+  },
+  {
+    "ep": 864,
+    "chapters": "2492-2494",
+    "title": "Quyết chiến Đạo Tôn, có chết cũng không hối hận"
+  },
+  {
+    "ep": 865,
+    "chapters": "2495-2498",
+    "title": "Cái chết của La Thái Tông"
+  },
+  {
+    "ep": 866,
+    "chapters": "2499-2501",
+    "title": "Một loại bất biến"
+  },
+  {
+    "ep": 867,
+    "chapters": "2502-2504",
+    "title": "Cái chết của Hoa Đạo Chủ"
+  },
+  {
+    "ep": 868,
+    "chapters": "2505-2508",
+    "title": "Linh bảo vô chủ, ra tay vơ vét"
+  },
+  {
+    "ep": 869,
+    "chapters": "2509-2511",
+    "title": "Đệ nhất thánh địa, Khai Nguyên thần phủ"
+  },
+  {
+    "ep": 870,
+    "chapters": "2512-2515",
+    "title": "Bỉ Ngạn không tồn tại"
+  },
+  {
+    "ep": 871,
+    "chapters": "2516-2518",
+    "title": "Uy năng khôn lường"
+  },
+  {
+    "ep": 872,
+    "chapters": "2519-2521",
+    "title": "Truyền thừa bất hủ, chấp niệm khó tiêu"
+  },
+  {
+    "ep": 873,
+    "chapters": "2522-2525",
+    "title": "Tổ Thần khai thiên"
+  },
+  {
+    "ep": 874,
+    "chapters": "2526-2528",
+    "title": "Lao đi trong thời gian"
+  },
+  {
+    "ep": 875,
+    "chapters": "2529-2532",
+    "title": "Đệ nhất Bỉ Ngạn , Hồng Mông Đạo Chủ"
+  },
+  {
+    "ep": 876,
+    "chapters": "2533-2535",
+    "title": "Hồng Mông vốn nhất trí"
+  },
+  {
+    "ep": 877,
+    "chapters": "2536-2538",
+    "title": "Lâm La trừ kiếp vận"
+  },
+  {
+    "ep": 878,
+    "chapters": "2539-2542",
+    "title": "Đạo Chủ gà mờ"
+  },
+  {
+    "ep": 879,
+    "chapters": "2543-2545",
+    "title": "La Đạo Chủ nhập kiếp"
+  },
+  {
+    "ep": 880,
+    "chapters": "2546-2549",
+    "title": "Cửu Linh Thời Không thiên kiếp"
+  },
+  {
+    "ep": 881,
+    "chapters": "2550-2552",
+    "title": "Thái Nhất và La Thế Tông"
+  },
+  {
+    "ep": 882,
+    "chapters": "2553-2555",
+    "title": "Lao về hai phía"
+  },
+  {
+    "ep": 883,
+    "chapters": "2556-2559",
+    "title": "Cửu Khâu sơn phong sơn"
+  },
+  {
+    "ep": 884,
+    "chapters": "2560-2562",
+    "title": "Thông Thiên diệt đạo"
+  },
+  {
+    "ep": 885,
+    "chapters": "2563-2566",
+    "title": "Ngươi phải hoàn trả nhân quả"
+  },
+  {
+    "ep": 886,
+    "chapters": "2567-2569",
+    "title": "Ta muốn cả hai"
+  },
+  {
+    "ep": 887,
+    "chapters": "2570-2572",
+    "title": "Hậu Thiên ngự Tiên Thiên"
+  },
+  {
+    "ep": 888,
+    "chapters": "2573-2576",
+    "title": "Pháp bảo náo loạn, hư không hỏi đạo"
+  },
+  {
+    "ep": 889,
+    "chapters": "2577-2579",
+    "title": "Hư không"
+  },
+  {
+    "ep": 890,
+    "chapters": "2580-2583",
+    "title": "Che đậy nhân quả"
+  },
+  {
+    "ep": 891,
+    "chapters": "2584-2586",
+    "title": "Đạo Tịch duyên đến, Bỉ Ngạn nổi kiếp"
+  },
+  {
+    "ep": 892,
+    "chapters": "2587-2589",
+    "title": "Đại đạo vỡ nát"
+  },
+  {
+    "ep": 893,
+    "chapters": "2590-2593",
+    "title": "Truyền thừa"
+  },
+  {
+    "ep": 894,
+    "chapters": "2594-2596",
+    "title": "Động Huyền cứu thế"
+  },
+  {
+    "ep": 895,
+    "chapters": "2597-2600",
+    "title": "Tiên Thiên Cửu Đạo, Nhân Quả đệ nhất"
+  },
+  {
+    "ep": 896,
+    "chapters": "2601-2603",
+    "title": "Thời không vỡ nát"
+  },
+  {
+    "ep": 897,
+    "chapters": "2604-2606",
+    "title": "Quyết chiến Lâm Truyền Đình!"
+  },
+  {
+    "ep": 898,
+    "chapters": "2607-2610",
+    "title": "Đạo lập hư không"
+  },
+  {
+    "ep": 899,
+    "chapters": "2611-2613",
+    "title": "Nhân quả rối loạn, đại đạo nát tan"
+  },
+  {
+    "ep": 900,
+    "chapters": "2614-2617",
+    "title": "Bỉ Ngạn đạo khóc, đoạt lấy sinh cơ"
+  },
+  {
+    "ep": 901,
+    "chapters": "2618-2620",
+    "title": "Bên trong kiếp vận"
+  },
+  {
+    "ep": 902,
+    "chapters": "2621-2623",
+    "title": "Không vì thương sinh"
+  },
+  {
+    "ep": 903,
+    "chapters": "2624-2627",
+    "title": "Trong ngoài Hồng Nguyên, thần thông Tam Tuần"
+  },
+  {
+    "ep": 904,
+    "chapters": "2628-2630",
+    "title": "Quái vật"
+  },
+  {
+    "ep": 905,
+    "chapters": "2631-2634",
+    "title": "Đạo Tôn chứng thực, ngộ tính đệ nhất"
+  },
+  {
+    "ep": 906,
+    "chapters": "2635-2637",
+    "title": "Truyền Đình vẫn lạc, Tịch Diệt Kiếp hiện"
+  },
+  {
+    "ep": 907,
+    "chapters": "2638-2641",
+    "title": "Sơ hở của Đạo Tôn"
+  },
+  {
+    "ep": 908,
+    "chapters": "2642-2644",
+    "title": "Tam giới đệ nhất lưu manh"
+  },
+  {
+    "ep": 909,
+    "chapters": "2645-2648",
+    "title": "Thất sinh thất diệt, men theo tịch diệt"
+  },
+  {
+    "ep": 910,
+    "chapters": "2649-2651",
+    "title": "Thiện ác thị phi do ai định?"
+  },
+  {
+    "ep": 911,
+    "chapters": "2652-2655",
+    "title": "âm Dương rối loạn đạo tan nát"
+  },
+  {
+    "ep": 912,
+    "chapters": "2656-2658",
+    "title": "Đạo Tịch luận đạo"
+  },
+  {
+    "ep": 913,
+    "chapters": "2659-2662",
+    "title": "Thái Nhất đạo tan, Thánh Hải tìm vợ"
+  },
+  {
+    "ep": 914,
+    "chapters": "2663-2665",
+    "title": "Đạo hiệu Tịch Diệt"
+  },
+  {
+    "ep": 915,
+    "chapters": "2666-2669",
+    "title": "Bỉ Ngạn hồi quang"
+  },
+  {
+    "ep": 916,
+    "chapters": "2670-2672",
+    "title": "Nhân kiếp, đạo thương"
+  },
+  {
+    "ep": 917,
+    "chapters": "2673-2676",
+    "title": "Hỗn Độn Hải, không công bằng"
+  },
+  {
+    "ep": 918,
+    "chapters": "2677-2679",
+    "title": "Bỉ Ngạn mới, hy vọng mới"
+  },
+  {
+    "ep": 919,
+    "chapters": "2680-2683",
+    "title": "Tông Nguyên nhập Tịch Diệt, Hứa Ứng diễn tương lai!"
+  },
+  {
+    "ep": 920,
+    "chapters": "2684-2686",
+    "title": "Trên Huyền Khung, Vô Lượng Ngọc Hoàng Chí Chân Thánh Chung Đạo Tổ"
+  },
+  {
+    "ep": 921,
+    "chapters": "2687-2690",
+    "title": "Gà và Đạo Chủ"
+  },
+  {
+    "ep": 922,
+    "chapters": "2691-2693",
+    "title": "Trong điện của ngươi có đại nhân vật"
+  },
+  {
+    "ep": 923,
+    "chapters": "2694-2697",
+    "title": "Nên như thế"
+  },
+  {
+    "ep": 924,
+    "chapters": "2698-2700",
+    "title": "Chung gia, cầu phú quý"
+  },
+  {
+    "ep": 925,
+    "chapters": "2701-2704",
+    "title": "Ngươi rất lợi hại, nhưng luyện sai rồi"
+  },
+  {
+    "ep": 926,
+    "chapters": "2705-2707",
+    "title": "Đập đạo thống của người khác"
+  },
+  {
+    "ep": 927,
+    "chapters": "2708-2711",
+    "title": "Vĩnh Lạc Chân Quân dã tâm bừng bừng"
+  },
+  {
+    "ep": 928,
+    "chapters": "2712-2714",
+    "title": "Quần hùng rơi vào Minh Tước phủ"
+  },
+  {
+    "ep": 929,
+    "chapters": "2715-2718",
+    "title": "Hỗn độn vô tình, tôn chỉ của Đạo Minh"
+  },
+  {
+    "ep": 930,
+    "chapters": "2719-2721",
+    "title": "Tiên Thiên Cửu Đạo, Luân Hồi đệ nhất"
+  },
+  {
+    "ep": 931,
+    "chapters": "2722-2725",
+    "title": "Tương lai đã chết"
+  },
+  {
+    "ep": 932,
+    "chapters": "2726-2728",
+    "title": "Cẩn Du quan, Tà đạo nhân"
+  },
+  {
+    "ep": 933,
+    "chapters": "2729-2732",
+    "title": "Người đầu tiên Hư Không đắc đạo trong Hỗn Độn Hải"
+  },
+  {
+    "ep": 934,
+    "chapters": "2733-2735",
+    "title": "Người hộ đạo"
+  },
+  {
+    "ep": 935,
+    "chapters": "2736-2739",
+    "title": "Hỗn Độn Hải, chuông ấn đại chiến"
+  },
+  {
+    "ep": 936,
+    "chapters": "2740-2742",
+    "title": "Tự tìm đường chết"
+  },
+  {
+    "ep": 937,
+    "chapters": "2743-2746",
+    "title": "Quan tài bay tới từ hải ngoại"
+  },
+  {
+    "ep": 938,
+    "chapters": "2747-2749",
+    "title": "Nguyên Thủy đạo khí"
+  },
+  {
+    "ep": 939,
+    "chapters": "2750-2753",
+    "title": "Hư không vô địch"
+  },
+  {
+    "ep": 940,
+    "chapters": "2754-2756",
+    "title": "Đại đạo vốn vô tình"
+  },
+  {
+    "ep": 941,
+    "chapters": "2757-2760",
+    "title": "Hỗn Nguyên Tiên Đế"
+  },
+  {
+    "ep": 942,
+    "chapters": "2761-2763",
+    "title": "Hồng Mông Vô Lượng kiếp kinh"
+  },
+  {
+    "ep": 943,
+    "chapters": "2764-2767",
+    "title": "Lễ Nguyên Ái"
+  },
+  {
+    "ep": 944,
+    "chapters": "2768-2770",
+    "title": "Hồng Nguyên chư đế, chỉ thế mà thôi"
+  },
+  {
+    "ep": 945,
+    "chapters": "2771-2774",
+    "title": "Tiểu lang quân như ý"
+  },
+  {
+    "ep": 946,
+    "chapters": "2775-2777",
+    "title": "Chỉ thế mà thôi"
+  },
+  {
+    "ep": 947,
+    "chapters": "2778-2780",
+    "title": "Trận chiến lễ Nguyên Ái"
+  },
+  {
+    "ep": 948,
+    "chapters": "2781-2784",
+    "title": "Sào cắm sâu khó nhổ"
+  },
+  {
+    "ep": 949,
+    "chapters": "2785-2787",
+    "title": "Quả nhiên là thế"
+  },
+  {
+    "ep": 950,
+    "chapters": "2788-2791",
+    "title": "Tụng niệm tên ta"
+  },
+  {
+    "ep": 951,
+    "chapters": "2792-2794",
+    "title": "Hỗn Nguyên vũ trụ và mộ phần"
+  },
+  {
+    "ep": 952,
+    "chapters": "2795-2797",
+    "title": "Trong quan tài vang lên tiếng người"
+  },
+  {
+    "ep": 953,
+    "chapters": "2798-2801",
+    "title": "Người trên kẻ dưới"
+  },
+  {
+    "ep": 954,
+    "chapters": "2802-2804",
+    "title": "Tranh đoạt đại nhân vật"
+  },
+  {
+    "ep": 955,
+    "chapters": "2805-2808",
+    "title": "Hồng Mông công tử"
+  },
+  {
+    "ep": 956,
+    "chapters": "2809-2811",
+    "title": "Khởi nguồn của vết nứt Hỗn Độn Hải"
+  },
+  {
+    "ep": 957,
+    "chapters": "2812-2815",
+    "title": "Hỗn Độn Chủ hiện thân"
+  },
+  {
+    "ep": 958,
+    "chapters": "2816-2818",
+    "title": "Khách đến từ Đại Hư Không"
+  },
+  {
+    "ep": 959,
+    "chapters": "2819-2822",
+    "title": "Đạo hiệu: Thái Hoàng"
+  },
+  {
+    "ep": 960,
+    "chapters": "2823-2825",
+    "title": "Truyền thừa Hỗn Độn Chủ"
+  },
+  {
+    "ep": 961,
+    "chapters": "2826-2829",
+    "title": "Thiên tôn phục sinh"
+  },
+  {
+    "ep": 962,
+    "chapters": "2830-2832",
+    "title": "Minh chủ Đạo Minh"
+  },
+  {
+    "ep": 963,
+    "chapters": "2833-2836",
+    "title": "Sáng nghe đạo, chiều chết cũng cam tâm"
+  },
+  {
+    "ep": 964,
+    "chapters": "2837-2839",
+    "title": "Tôn chỉ của Đạo Minh"
+  },
+  {
+    "ep": 965,
+    "chapters": "2840-2843",
+    "title": "Rời khỏi Đạo Minh"
+  },
+  {
+    "ep": 966,
+    "chapters": "2844-2846",
+    "title": "Ta đã đắc đạo"
+  },
+  {
+    "ep": 967,
+    "chapters": "2847-2850",
+    "title": "Cửu Đạo Luân Hồi, nhất trảm kinh thiên"
+  },
+  {
+    "ep": 968,
+    "chapters": "2851-2853",
+    "title": "Đao chặt tận cùng đại đạo"
+  },
+  {
+    "ep": 969,
+    "chapters": "2854-2857",
+    "title": "Nhân đạo"
+  },
+  {
+    "ep": 970,
+    "chapters": "2858-2860",
+    "title": "Cuộc đời trong Hỗn Độn Hải"
+  },
+  {
+    "ep": 971,
+    "chapters": "2861-2864",
+    "title": "Người dưng"
+  },
+  {
+    "ep": 972,
+    "chapters": "2865-2867",
+    "title": "Ngọc Hư Thiên Tôn"
+  },
+  {
+    "ep": 973,
+    "chapters": "2868-2871",
+    "title": "Hỗn Độn Hải chi chủ"
+  },
+  {
+    "ep": 974,
+    "chapters": "2872-2874",
+    "title": "Cố nhân của Nghĩa Minh"
+  },
+  {
+    "ep": 975,
+    "chapters": "2875-2878",
+    "title": "Đạo huynh"
+  },
+  {
+    "ep": 976,
+    "chapters": "2879-2881",
+    "title": "Thiên Tôn"
+  },
+  {
+    "ep": 977,
+    "chapters": "2882-2885",
+    "title": "Nguyên Thủy Đạo Chỉ"
+  },
+  {
+    "ep": 978,
+    "chapters": "2886-2888",
+    "title": "Trung Đình giới khư"
+  },
+  {
+    "ep": 979,
+    "chapters": "2889-2892",
+    "title": "Khai Thiên Nhất Kích"
+  },
+  {
+    "ep": 980,
+    "chapters": "2893-2895",
+    "title": "Cái chết của Đế Thần"
+  },
+  {
+    "ep": 981,
+    "chapters": "2896-2899",
+    "title": "Hỗn Độn Hải không cần nói công bằng"
+  },
+  {
+    "ep": 982,
+    "chapters": "2900-2902",
+    "title": "Hi sinh thì đã sao"
+  },
+  {
+    "ep": 983,
+    "chapters": "2903-2906",
+    "title": "Lừa gạt Hỗn Độn Hải"
+  },
+  {
+    "ep": 984,
+    "chapters": "2907-2909",
+    "title": "Mũi đao chỉ tới, thấy Tịch Diệt chân thật"
+  },
+  {
+    "ep": 985,
+    "chapters": "2910-2913",
+    "title": "Đạo là vô tình lại hữu tình"
+  },
+  {
+    "ep": 986,
+    "chapters": "2914-2916",
+    "title": "Hỗn độn nhân quả"
+  },
+  {
+    "ep": 987,
+    "chapters": "2917-2919",
+    "title": "Hắn hết lòng tuân thủ hứa hẹn"
+  },
+  {
+    "ep": 988,
+    "chapters": "2920-2923",
+    "title": "Ta và ngươi đều ngẫu nhiên"
+  },
+  {
+    "ep": 989,
+    "chapters": "2924-2926",
+    "title": "Đánh làm mẫu"
+  },
+  {
+    "ep": 990,
+    "chapters": "2927-2930",
+    "title": "Đệ nhất linh căn trong Hỗn Độn Hải"
+  },
+  {
+    "ep": 991,
+    "chapters": "2931-2933",
+    "title": "Tất cả các ngươi đều phải chết"
+  },
+  {
+    "ep": 992,
+    "chapters": "2934-2936",
+    "title": "Trận chiến diệt môn"
+  },
+  {
+    "ep": 993,
+    "chapters": "2937-2940",
+    "title": "Mắt tỏa song quang tiễn Đạo Minh"
+  },
+  {
+    "ep": 994,
+    "chapters": "2941-2943",
+    "title": "Hỗn Độn không phải là đạo"
+  },
+  {
+    "ep": 995,
+    "chapters": "2944-2947",
+    "title": "Nhân Kiếp"
+  },
+  {
+    "ep": 996,
+    "chapters": "2948-2950",
+    "title": "Trời sinh đa nghi"
+  },
+  {
+    "ep": 997,
+    "chapters": "2951-2954",
+    "title": "Diệt trừ Minh chủ Nghĩa Minh"
+  },
+  {
+    "ep": 998,
+    "chapters": "2955-2957",
+    "title": "Ám toán Nguyên Thủy"
+  },
+  {
+    "ep": 999,
+    "chapters": "2958-2961",
+    "title": "Nguyên Thủy kiếp số"
+  },
+  {
+    "ep": 1000,
+    "chapters": "2962-2964",
+    "title": "Trồng linh căn trong biển"
+  },
+  {
+    "ep": 1001,
+    "chapters": "2965-2968",
+    "title": "Nguyên Thủy chặn giết"
+  },
+  {
+    "ep": 1002,
+    "chapters": "2969-2971",
+    "title": "Đạo lực thống nhất"
+  },
+  {
+    "ep": 1003,
+    "chapters": "2972-2975",
+    "title": "Chí bảo mạnh nhất"
+  },
+  {
+    "ep": 1004,
+    "chapters": "2976-2978",
+    "title": "Nguyên Thủy nhân kiếp"
+  },
+  {
+    "ep": 1005,
+    "chapters": "2979-2982",
+    "title": "Đạo Hoàng"
+  },
+  {
+    "ep": 1006,
+    "chapters": "2983-2985",
+    "title": "Không hề chịu lực, không có kẽ hở"
+  },
+  {
+    "ep": 1007,
+    "chapters": "2986-2988",
+    "title": "Thông đồng làm bậy"
+  },
+  {
+    "ep": 1008,
+    "chapters": "2989-2992",
+    "title": "Đồng minh"
+  },
+  {
+    "ep": 1009,
+    "chapters": "2993-2995",
+    "title": "Có gì mà dạy ta?"
+  },
+  {
+    "ep": 1010,
+    "chapters": "2996-2999",
+    "title": "Hộp báu đại đạo"
+  },
+  {
+    "ep": 1011,
+    "chapters": "3000-3002",
+    "title": "Thi Đức Thượng Nhân"
+  },
+  {
+    "ep": 1012,
+    "chapters": "3003-3005",
+    "title": "Thánh Tổ thần bí"
+  },
+  {
+    "ep": 1013,
+    "chapters": "3006-3009",
+    "title": "Hứa Ứng, tuyệt không ương ngạnh"
+  },
+  {
+    "ep": 1014,
+    "chapters": "3010-3012",
+    "title": "Đại Hư Không, một đại dương màu tím"
+  },
+  {
+    "ep": 1015,
+    "chapters": "3013-3016",
+    "title": "Hồng Mông đạo hải, đại đạo của ta đã thành"
+  },
+  {
+    "ep": 1016,
+    "chapters": "3017-3019",
+    "title": "Uy lực của hộp báu"
+  },
+  {
+    "ep": 1017,
+    "chapters": "3020-3023",
+    "title": "Quyết liệt"
+  },
+  {
+    "ep": 1018,
+    "chapters": "3024-3026",
+    "title": "Đạo bất đồng"
+  },
+  {
+    "ep": 1019,
+    "chapters": "3027-3030",
+    "title": "Hậu Thiên đạo hải"
+  },
+  {
+    "ep": 1020,
+    "chapters": "3031-3033",
+    "title": "Tượng Đế luận đạo thiên"
+  },
+  {
+    "ep": 1021,
+    "chapters": "3034-3037",
+    "title": "Trường Tôn Thánh Hải và Thông Thiên Đạo Nhân"
+  },
+  {
+    "ep": 1022,
+    "chapters": "3038-3040",
+    "title": "Hỗn Độn đạo tràng"
+  },
+  {
+    "ep": 1023,
+    "chapters": "3041-3044",
+    "title": "Quyết chiến Huyền Nguyên"
+  },
+  {
+    "ep": 1024,
+    "chapters": "3045-3047",
+    "title": "Trận chiến sư đồ"
+  },
+  {
+    "ep": 1025,
+    "chapters": "3048-3051",
+    "title": "Chứng đạo Nguyên Thủy"
+  },
+  {
+    "ep": 1026,
+    "chapters": "3052-3054",
+    "title": "Không có ngoại lệ"
+  },
+  {
+    "ep": 1027,
+    "chapters": "3055-3057",
+    "title": "Quét ngang mộ phần"
+  },
+  {
+    "ep": 1028,
+    "chapters": "3058-3061",
+    "title": "Cứu viện Thánh Tổ, độc thủ phía sau màn"
+  },
+  {
+    "ep": 1029,
+    "chapters": "3062-3064",
+    "title": "Đồ sưu tầm của Thánh Tổ"
+  },
+  {
+    "ep": 1030,
+    "chapters": "3065-3068",
+    "title": "Hậu Thiên đạo diệu, biến ảo vô cực"
+  },
+  {
+    "ep": 1031,
+    "chapters": "3069-3071",
+    "title": "Trả lại nhân quả"
+  },
+  {
+    "ep": 1032,
+    "chapters": "3072-3074",
+    "title": "Mộ phần diệt vong"
+  },
+  {
+    "ep": 1033,
+    "chapters": "3075-3078",
+    "title": "Đạo hải dội ngược"
+  },
+  {
+    "ep": 1034,
+    "chapters": "3079-3081",
+    "title": "Thấy được đại đạo chân thật, xin chết đền báo"
+  },
+  {
+    "ep": 1035,
+    "chapters": "3082-3085",
+    "title": "Cái gọi là Nguyên Thủy"
+  },
+  {
+    "ep": 1036,
+    "chapters": "3086-3088",
+    "title": "Thấy đại đạo chân thật"
+  },
+  {
+    "ep": 1037,
+    "chapters": "3089-3092",
+    "title": "Tựa như cố nhân trở về"
+  },
+  {
+    "ep": 1038,
+    "chapters": "3093-3093",
+    "title": "Cảm nghĩ tác giả"
+  }
+]

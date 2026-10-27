@@ -1,0 +1,71 @@
+﻿{
+    "schema_version":  "omnichar-v1.0",
+    "character_id":  "nhan_khong_thanh",
+    "name":  {
+                 "vi":  "Nháº¡n KhÃ´ng ThÃ nh",
+                 "zh":  "é›ç©ºåŸŽ",
+                 "en":  "Nhan Khong Thanh"
+             },
+    "core_identity":  {
+                          "archetype":  "20-year-old aristocratic elite Daoist swordsman from ancient Mount Emei (3,000 years ago)",
+                          "facial_features":  "Refined sharp handsome aristocratic face, proud confident smirk, piercing aloof gaze, fair complexion",
+                          "hair":  "High topknot bun crowned with an ornate green jade hairpin (ngoc tram / ngoc quan), long silky black hair cascading over shoulders"
+                      },
+    "wardrobe_and_gear":  {
+                              "clothing":  "Luxurious emerald-green layered silk hanfu robe with sleeveless charcoal-black outer mantle, delicate celestial golden cloud embroidery trims, white inner cuffs and under-robe, scholar boots",
+                              "weapons_and_artifacts":  [
+                                                            {
+                                                                "name":  "BÃ­ch Ngá»c Phi Kiáº¿m (Emerald Jade Scabbard Sword)",
+                                                                "visual":  "Ancient green jade scabbard sword with gilded brass fittings, channeling radiant golden sword Qi and surrounded by swirling yellow Daoist talismans"
+                                                            }
+                                                        ]
+                          },
+    "palette":  {
+                    "emerald_green":  "#2E7D32",
+                    "charcoal_black":  "#1A1A1D",
+                    "celestial_gold":  "#FFD700",
+                    "jade_accent":  "#50C878"
+                },
+    "prompt_anchors":  {
+                           "consistency_prefix":  "Maintaining strict character consistency with the reference image: The exact same character Nhan Khong Thanh (without changing original face, keep 100% identical facial features, bone structure, skin tone, eye shape, and hairstyle).",
+                           "style_presets":  {
+                                                 "donghua_3d":  "Realistic 3D CGI Chinese Donghua / Unreal Engine 5 cinematic style, ray-traced lighting, subsurface scattering on skin, photorealistic fabric textures",
+                                                 "manhua_2d":  "Studio anime concept art, clean cel-shading, dynamic Chinese manhua ink lines, 8k resolution"
+                                             }
+                       },
+    "references":  {
+                       "charsheet_2d":  "characters/anchors/nhan_khong_thanh_sheet_1790823473924.jpg",
+                       "charsheet_3d":  "characters/anchors/nhan_khong_thanh_3d_1790823738847.jpg",
+                       "charsheet_hyperrealistic_3d":  "characters/anchors/nhan_khong_thanh_hyperrealistic_3d_sheet_1790826993505.jpg",
+                       "charsheet_matrix_template":  "characters/anchors/nhan_khong_thanh_comprehensive_matrix_sheet_1790827772257.jpg",
+                       "charsheet_template1_master_sheet":  "characters/anchors/nhan_khong_thanh_template1_sheet_1790828503764.jpg",
+                       "charsheet_liveaction_master":  "characters/anchors/nhan_khong_thanh_liveaction_character_sheet.jpg"
+                   },
+    "versioned_takes":  [
+                            {
+                                "id":  "take_01_model_sheet_2d",
+                                "path":  "characters/anchors/nhan_khong_thanh_sheet_1790823473924.jpg"
+                            },
+                            {
+                                "id":  "take_02_model_sheet_3d",
+                                "path":  "characters/anchors/nhan_khong_thanh_3d_1790823738847.jpg"
+                            },
+                            {
+                                "id":  "take_03_hyperrealistic_3d_metahuman_sheet",
+                                "path":  "characters/anchors/nhan_khong_thanh_hyperrealistic_3d_sheet_1790826993505.jpg"
+                            },
+                            {
+                                "id":  "take_04_matrix_expression_gesture_sheet",
+                                "path":  "characters/anchors/nhan_khong_thanh_comprehensive_matrix_sheet_1790827772257.jpg"
+                            },
+                            {
+                                "id":  "take_05_template1_cinematic_hero_portrait_sheet",
+                                "path":  "characters/anchors/nhan_khong_thanh_template1_sheet_1790828503764.jpg"
+                            },
+                            {
+                                "id":  "take_06_liveaction_production_sheet",
+                                "path":  "characters/anchors/nhan_khong_thanh_liveaction_character_sheet.jpg",
+                                "description":  "Full 16:9 Live-Action Solo Character Sheet: Turnaround (180cm), Head Study (Arrogant sneer, Cold look), Bich Ngoc Kiem \u0026 Talismans"
+                            }
+                        ]
+}
